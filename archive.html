@@ -1,0 +1,69 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>往期归档 · 具身智能论文日报</title><style>
+:root{--paper:#f7f5f0;--surface:#fff;--ink:#1c1b19;--ink-2:#5c584f;--ink-3:#928d82;--line:#e8e3d9;--accent:#1668c8;--accent-soft:#e8f2fc;--gold:#a8812c;--gold-soft:#f7f0dd;--blue:#2f5d8a;--green:#2f6b4f;--green-soft:#e7f2ec;--shadow:0 1px 2px rgba(30,25,15,.04),0 8px 24px rgba(30,25,15,.05);--serif:"Songti SC","Noto Serif CJK SC","Source Han Serif SC",STSong,SimSun,serif;--sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Segoe UI",Roboto,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:15px;line-height:1.75;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:920px;margin:0 auto;padding:0 20px 60px}
+header.masthead{padding:34px 0 0}
+.topline{display:flex;justify-content:space-between;font-size:12px;color:var(--ink-3);letter-spacing:.08em;border-top:3px double var(--ink);padding-top:10px}
+.brand{text-align:center;padding:18px 0 14px;border-bottom:1px solid var(--ink)}
+.brand h1{font-family:var(--serif);font-size:46px;letter-spacing:.16em;font-weight:700;line-height:1.15}
+.brand .en{font-size:11px;letter-spacing:.38em;color:var(--accent);margin-top:8px;text-transform:uppercase}
+.brand .tagline{font-size:13px;color:var(--ink-2);margin-top:12px}
+.metaline{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;font-size:12px;color:var(--ink-3);padding:10px 0;border-bottom:1px solid var(--line)}
+.metaline .navlinks{display:flex;gap:14px;margin-left:auto}
+.metaline .navlinks a{color:var(--ink-2);border-bottom:1px solid var(--line);padding-bottom:1px}
+.metaline .navlinks a:hover{color:var(--accent);border-color:var(--accent)}
+.pagenav{padding:20px 0 4px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.datechip{font-family:var(--serif);font-size:24px;font-weight:700}
+.datechip small{font-family:var(--sans);font-size:12px;color:var(--ink-3);font-weight:400;margin-left:8px}
+.compiled-badge{display:inline-block;font-size:12px;font-weight:700;color:#fff;background:var(--accent);border-radius:20px;padding:4px 13px;margin-left:10px;vertical-align:middle;white-space:nowrap}
+.pn-right{margin-left:auto;display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--ink-3)}
+.pn-right a{color:var(--blue);border-bottom:1px dashed var(--line)}
+.summary{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:4px;padding:18px 20px;margin:14px 0 24px;box-shadow:var(--shadow)}
+.summary .label{font-size:11px;letter-spacing:.2em;color:var(--accent);font-weight:600}
+.summary p{font-family:var(--serif);font-size:16px;line-height:1.85;margin-top:6px}
+.sec-intro{display:flex;align-items:baseline;gap:14px;margin:28px 0 16px}
+.sec-intro .big{font-family:var(--serif);font-size:25px;font-weight:700}
+.sec-intro .sub{font-size:12px;color:var(--ink-3)}
+.sec-intro .rule{flex:1;height:1px;background:var(--line)}
+.news{display:grid;grid-template-columns:40px 1fr;gap:16px;padding:18px 8px;border-bottom:1px solid var(--line)}
+.news .idx{font-family:var(--serif);font-size:29px;font-weight:700;color:var(--line);line-height:1}
+.news h3{font-family:var(--serif);font-size:19px;line-height:1.5;font-weight:700;margin:2px 0 10px}
+.news h3 .aid{font-family:var(--sans);font-size:12px;font-weight:400;color:var(--ink-3);margin-left:8px}
+.detail{list-style:none}
+.detail li{margin:6px 0;font-size:14px;color:var(--ink-2);line-height:1.8}
+.detail b{color:var(--ink);font-weight:600}
+a.ext{color:var(--blue);border-bottom:1px dashed var(--line)}
+a.ext:hover{border-color:var(--blue)}
+.quick{list-style:none;background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:10px 18px;box-shadow:var(--shadow)}
+.quick li{padding:9px 0;border-bottom:1px dashed var(--line);font-size:14px;color:var(--ink-2)}
+.quick li:last-child{border-bottom:none}
+.extra-box{background:var(--gold-soft);border:1px solid #efe4c6;border-radius:5px;padding:14px 18px;margin:16px 0;font-size:13.5px;color:#6d5820}
+.extra-box h4{font-family:var(--serif);font-size:15px;margin-bottom:6px;color:#5a4818}
+.extra-box ol,.extra-box ul{margin:4px 0 0 20px;line-height:1.85}
+.glossary{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:12px 18px;margin:14px 0 24px;box-shadow:var(--shadow)}
+.glossary summary{cursor:pointer;font-weight:600;font-size:14px;color:var(--blue)}
+.glossary ul{list-style:none;margin-top:12px}
+.glossary li{font-size:13px;color:var(--ink-2);padding:4px 0;border-top:1px dashed var(--line)}
+.glossary li b{color:var(--ink)}
+.arch-item{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:16px 18px;margin:12px 0;box-shadow:var(--shadow)}
+.arch-item h3{font-family:var(--serif);font-size:19px;margin-bottom:4px}
+.arch-item p{font-size:13.5px;color:var(--ink-2)}
+.arch-item .meta{font-size:11.5px;color:var(--ink-3);margin-top:6px}
+footer{margin-top:40px;padding-top:14px;border-top:1px solid var(--line);font-size:11.5px;color:var(--ink-3);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+@media(max-width:600px){.brand h1{font-size:32px}.news{grid-template-columns:30px 1fr;gap:10px}.news .idx{font-size:22px}}
+</style></head><body><div class="wrap"><header class="masthead"><div class="topline"><span>具身智能 · 人形机器人 · 论文追踪</span><span>DAILY PAPER RADAR</span></div><div class="brand"><h1>具身智能论文日报</h1><div class="en">Embodied AI &amp; Humanoid Robotics</div><div class="tagline">每日精选 · 白话写透 · 关键名词有解释</div></div><div class="metaline"><span>数据来源：arXiv + HuggingFace Papers</span><div class="navlinks"><a href="index.html">最新一期</a><a href="archive.html">往期归档</a><a href="具身智能论文日报.md">Markdown 原文</a><a href="https://github.com/chyin/ResearchRadar" target="_blank" rel="noopener">GitHub</a></div></div></header><details class="glossary"><summary>名词小抄（点开查看术语白话解释）</summary><ul><li><b>具身智能</b>：让 AI 不只「说话、看图」，而是操控一个物理身体去完成任务。</li>
+<li><b>VLA（视觉-语言-动作模型）</b>：给机器人看摄像头画面 + 一句指令，直接输出手臂/全身怎么动，是当前主流路线。</li>
+<li><b>WAM（世界动作模型）/ 世界模型</b>：先让模型在脑中「预演接下来画面怎么变」，再据此决定动作；训练时多学一份视频预测，相当于多一个监督信号。</li>
+<li><b>遥操作</b>：人戴设备或拿手柄操控机器人录示范，用来训练机器人；贵且慢，是行业数据瓶颈。</li>
+<li><b>sim2real（仿真到真机）</b>：在仿真里训练或评测，再搬到真机；难点是仿真的物理和现实有差距。</li>
+<li><b>全身控制 / 移动操作</b>：人形机器人一边走路保持平衡、一边用手操作物体，手脚要协同，比单练手臂或单练走路难得多。</li>
+<li><b>重定向</b>：把人的动作、或别的机器人的示范，换算成本体关节能执行的动作。</li>
+<li><b>流匹配（flow matching）</b>：一类生成连续、细腻动作的训练方式，常见于新一代 VLA，知道是一类动作生成技术即可。</li>
+<li><b>在策略蒸馏</b>：让小模型照着自己跑出来的轨迹加「老师纠偏」继续练，用于持续提升而非从头重训。</li>
+<li><b>关节阻抗</b>：关节的「软硬程度」；偏硬扛得住负载，偏软能缓冲延迟和碰撞，调不好就抖或跟不上。</li>
+<li><b>3DGS（3D 高斯泼溅）</b>：把场景快速重建为高质量 3D 表示的技术，这里用来批量生成逼真的训练环境。</li>
+<li><b>行为基础模型（BFM）</b>：一个可被「提示」去完成摆姿势、跟踪动作、按奖励优化等多种目标的通用控制大模型。</li>
+<li><b>常用测试题库</b>：LIBERO、RoboTwin、RoboCasa、RLBench 是机器人操作的标准题库（多为仿真、部分真机），成功率只有在同一题库同一设定下才可比；VSI-Bench 考空间推理，Co3Dv2 / KITTI 是三维重建与深度数据集。</li></ul></details><div class="sec-intro"><span class="big">往期归档</span><span class="rule"></span></div><div class="arch-item"><h3><a href="2026-12-28.html">2026-12-28（周一）· 第 1 期</a></h3><p>人形全身控制补齐评测与部署基础设施，世界模型路线拿到更干净的对照证据。</p><div class="meta">整理时间：2026-12-28 17:30</div></div><footer><span>内容摘编自 arXiv / HuggingFace Papers 公开摘要，关键数字以论文原文为准</span><span><a class="ext" href="https://github.com/chyin/ResearchRadar" target="_blank" rel="noopener">chyin/ResearchRadar</a></span></footer></div></body></html>

@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>2026-12-28 · 具身智能论文日报</title><style>
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>2026-12-30 · 具身智能论文日报</title><style>
 :root{--paper:#f7f5f0;--surface:#fff;--ink:#1c1b19;--ink-2:#5c584f;--ink-3:#928d82;--line:#e8e3d9;--accent:#1668c8;--accent-soft:#e8f2fc;--gold:#a8812c;--gold-soft:#f7f0dd;--blue:#2f5d8a;--green:#2f6b4f;--green-soft:#e7f2ec;--shadow:0 1px 2px rgba(30,25,15,.04),0 8px 24px rgba(30,25,15,.05);--serif:"Songti SC","Noto Serif CJK SC","Source Han Serif SC",STSong,SimSun,serif;--sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Segoe UI",Roboto,sans-serif}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
@@ -54,7 +54,7 @@ a.ext:hover{border-color:var(--blue)}
 .arch-item .meta{font-size:11.5px;color:var(--ink-3);margin-top:6px}
 footer{margin-top:40px;padding-top:14px;border-top:1px solid var(--line);font-size:11.5px;color:var(--ink-3);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
 @media(max-width:600px){.brand h1{font-size:32px}.news{grid-template-columns:30px 1fr;gap:10px}.news .idx{font-size:22px}}
-</style></head><body><div class="wrap"><header class="masthead"><div class="topline"><span>具身智能 · 人形机器人 · 论文追踪</span><span>DAILY PAPER RADAR</span></div><div class="brand"><h1>具身智能论文日报</h1><div class="en">Embodied AI &amp; Humanoid Robotics</div><div class="tagline">每日精选 · 白话写透 · 关键名词有解释</div></div><div class="metaline"><span>数据来源：arXiv + HuggingFace Papers</span><div class="navlinks"><a href="index.html">最新一期</a><a href="archive.html">往期归档</a><a href="具身智能论文日报.md">Markdown 原文</a><a href="https://github.com/chyin/ResearchRadar" target="_blank" rel="noopener">GitHub</a></div></div></header><div class="pagenav"><span class="datechip">2026-12-28<small>周一</small></span><span class="compiled-badge">整理时间 2026-12-28 17:30</span><div class="pn-right"><a href="2026-12-28.html">本期独立页</a><a href="archive.html">往期归档</a></div></div><div class="summary"><div class="label">今日主线</div><p>人形全身控制补齐评测与部署基础设施，世界模型路线拿到更干净的对照证据。</p></div><details class="glossary"><summary>名词小抄（点开查看术语白话解释）</summary><ul><li><b>具身智能</b>：让 AI 不只「说话、看图」，而是操控一个物理身体去完成任务。</li>
+</style></head><body><div class="wrap"><header class="masthead"><div class="topline"><span>具身智能 · 人形机器人 · 论文追踪</span><span>DAILY PAPER RADAR</span></div><div class="brand"><h1>具身智能论文日报</h1><div class="en">Embodied AI &amp; Humanoid Robotics</div><div class="tagline">每日精选 · 白话写透 · 关键名词有解释</div></div><div class="metaline"><span>数据来源：arXiv + HuggingFace Papers</span><div class="navlinks"><a href="index.html">最新一期</a><a href="archive.html">往期归档</a><a href="具身智能论文日报.md">Markdown 原文</a><a href="https://github.com/chyin/ResearchRadar" target="_blank" rel="noopener">GitHub</a></div></div></header><div class="pagenav"><span class="datechip">2026-12-30<small>周三</small></span><span class="compiled-badge">整理时间 2026-12-30 00:25</span><div class="pn-right"><a href="2026-12-30.html">本期独立页</a><a href="archive.html">往期归档</a></div></div><div class="summary"><div class="label">今日主线</div><p>世界模型迈向通用零样本控制，人形落地与评测尺子同步收紧。</p></div><details class="glossary"><summary>名词小抄（点开查看术语白话解释）</summary><ul><li><b>具身智能</b>：让 AI 不只「说话、看图」，而是操控一个物理身体去完成任务。</li>
 <li><b>VLA（视觉-语言-动作模型）</b>：给机器人看摄像头画面 + 一句指令，直接输出手臂/全身怎么动，是当前主流路线。</li>
 <li><b>WAM（世界动作模型）/ 世界模型</b>：先让模型在脑中「预演接下来画面怎么变」，再据此决定动作；训练时多学一份视频预测，相当于多一个监督信号。</li>
 <li><b>遥操作</b>：人戴设备或拿手柄操控机器人录示范，用来训练机器人；贵且慢，是行业数据瓶颈。</li>
@@ -66,93 +66,103 @@ footer{margin-top:40px;padding-top:14px;border-top:1px solid var(--line);font-si
 <li><b>关节阻抗</b>：关节的「软硬程度」；偏硬扛得住负载，偏软能缓冲延迟和碰撞，调不好就抖或跟不上。</li>
 <li><b>3DGS（3D 高斯泼溅）</b>：把场景快速重建为高质量 3D 表示的技术，这里用来批量生成逼真的训练环境。</li>
 <li><b>行为基础模型（BFM）</b>：一个可被「提示」去完成摆姿势、跟踪动作、按奖励优化等多种目标的通用控制大模型。</li>
-<li><b>常用测试题库</b>：LIBERO、RoboTwin、RoboCasa、RLBench 是机器人操作的标准题库（多为仿真、部分真机），成功率只有在同一题库同一设定下才可比；VSI-Bench 考空间推理，Co3Dv2 / KITTI 是三维重建与深度数据集。</li></ul></details>
+<li><b>常用测试题库</b>：LIBERO、RoboTwin、RoboCasa、RLBench 是机器人操作的标准题库（多为仿真、部分真机），成功率只有在同一题库同一设定下才可比；VSI-Bench 考空间推理，Co3Dv2 / KITTI 是三维重建与深度数据集。</li>
+<li><b>RUA（机器人使用智能体）</b>：不专门训一套机器人动作模型，而是让通用大模型或代码智能体把机器人当「工具」，靠调用接口、看返回结果来分步干活。</li>
+<li><b>MoE（混合专家）</b>：大模型内部分成多个专司法子网络，每次只唤醒一小部分；总参数可以很大，但单次计算量和耗时明显小于同规模稠密模型。</li>
+<li><b>RLVR（可验证奖励强化学习）</b>：用「任务到底成没成」这类能自动判定对错的信号当奖励来练模型，不需要人工逐条打分。</li>
+<li><b>第一人称（egocentric）数据</b>：从人眼或头戴相机视角录下的干活视频，采集便宜、量大，但缺关节角度和按压力度，需要换算才能给机器人用。</li>
+<li><b>物理孪生</b>：把真实桌面/房间连同物体建出可跑物理仿真的数字副本，先在里面把动作试通，再把结果交给真机或世界模型。</li>
+<li><b>有效样本量</b>：同一条示范里连续动作彼此相关，不能把每个动作都当成一次独立试验；折算出来的「真正独立样本数」才决定成功率的可信度。</li>
+<li><b>点图（pointmap）</b>：给画面里每个像素标出它在三维空间的位置，让模型直接拿到「物体离我多远、往哪偏」的几何信息，而不是只靠图像猜。</li>
+<li><b>P50 / P99 延迟</b>：P50 是一半请求能在这么快内完成；P99 是 99% 的请求不超过它，代表最慢那 1% 的门槛，实时控制更在意 P99。</li>
+<li><b>DAggER（数据集聚合）</b>：让专家在策略自己跑偏、快要出错的状态下补示范，避免模型只见过「一路正确」的轨迹。</li></ul></details>
 <div class="sec-intro"><span class="big">重要档</span><span class="sub">10 篇</span><span class="rule"></span></div>
-<article class="news"><div class="idx">1</div><div><h3>WAM 在受控对比中多数任务击败 VLA<span class="aid">2612.41454</span></h3><ul class="detail">
-<li><b>卡在哪</b>：VLA 是「看图听令直接出手」，WAM 是「先脑补画面怎么变再出手」。以前比高低常不公平——基础模型、数据、动作模块全不一样，赢了也说不清赢在哪。</li>
-<li><b>怎么做的</b>：把变量锁死。同样规模的底座（一边 8B 视觉语言模型、一边 5B 视频生成模型）、完全相同的 6.38 亿参数动作模块、同一批示范与训练节奏，在三套题库上比 114 项操作任务。</li>
-<li><b>结果怎么读</b>：WAM 赢 62 项、平 20 项；真机常规场景 78% 对 72%，放进干扰物后 40% 对 27%（差距拉大）；示范数据翻倍时 WAM 从 60.25% 涨到 64.92%，VLA 从 57.25% 跌到 51.50%。说白了：「预测未来画面」这份额外监督，环境越乱、数据越多越占优。</li>
-<li><b>为什么值得看</b>：少数把对照做干净、还带真机验证的路线证据；要判断该押 VLA 还是世界动作模型，这篇绕不开。</li>
-<li><b>链接与开放</b>：<a class="ext" href="https://arxiv.org/abs/2612.41454" target="_blank" rel="noopener">arxiv.org/abs/2612.41454</a>；代码已开源 <a class="ext" href="https://github.com/iPPLab/WAM-vs-VLA" target="_blank" rel="noopener">github.com/iPPLab/WAM-vs-VLA</a></li>
+<article class="news"><div class="idx">1</div><div><h3>Mochi 2：把「预测下一帧」放大成通用机器人世界模型<span class="aid">2612.44398</span></h3><ul class="detail">
+<li><b>卡在哪</b>：让模型先在脑中预演「我这么动手，画面会怎么变」，再据此决定动作，是很有前景的路线；但现有视频生成模型一碰到没见过的机器人本体就变形、多路摄像头对不上、反应又太慢，很难直接当控制器。</li>
+<li><b>怎么做的</b>：Genmo 团队把「预测下一帧」这件事本身做大：450 亿参数的稀疏 MoE（混合专家，总参数大、每次只唤醒一小部分）模型，看了覆盖 70 多种人类与机器人形态的第一人称和机器人视频，只用「下一帧长什么样」这一个目标训练，不加动作标注；再从模型内部特征接一个轻量「逆动力学动作头」，把脑中预演直接翻译成机器人命令，不必等像素渲染出来；最后用自蒸馏把需要多步采样的「老师」压成几步就能出结果的「学生」，换取实时性。</li>
+<li><b>结果怎么读</b>：在盲评双臂操作视频真实性的 WorldJudge 上，9 个前沿视频模型里排第一；让模型自主推演两分钟去跟踪留出的真机轨迹，末端位置中位误差 1.2cm（约一个指节宽）；在 MolmoSpaces 题库上端到端零样本成功率 59.6%，比第二名高 10 个百分点、比榜单最好的世界动作模型高 20.6 个百分点；在双臂 YAM 与 Unitree G1 真机上越过 70 多项物理任务，没给目标任务的示范、也没做针对性微调。</li>
+<li><b>为什么值得看</b>：上期还在比「世界模型 vs VLA 谁更公平」，这篇直接把规模拉到 45B 并给出零样本跨本体控制结果，是对「视频预测能否长成机器人底座」的一次重要压力测试。</li>
+<li><b>链接与开放</b>：<a class="ext" href="https://arxiv.org/abs/2612.44398" target="_blank" rel="noopener">arxiv.org/abs/2612.44398</a>；项目页 <code>genmo.ai/blog/mochi2</code>；权重与代码是否开放待核实。</li>
 </ul></div></article>
-<article class="news"><div class="idx">2</div><div><h3>AWKN-Mark：人形全身移动操作的分阶段诊断基准<span class="aid">2612.41209</span></h3><ul class="detail">
-<li><b>卡在哪</b>：评测人形通常只报「最后成没成」，可一个复杂任务失败了，到底是没走近、没抓稳还是没放好，看不出来；而且仿真排名和真机表现常对不上。</li>
-<li><b>怎么做的</b>：在 EngineAI T800 Pro 上搭了 18 个任务、拆成 62 个打分阶段、录 1800 条遥操作示范；机器人满足物理条件就自动进入下一阶段，不中断任务。跑 6 种方法共 4320 次仿真，并用真机测量校准仿真。</li>
-<li><b>结果怎么读</b>：在 61 组「总成功率完全一样」的对比中，48 组靠阶段分看出了谁走得更远；把 Awaken-HI 和 GR00T N1.7 两个现成策略做零样本 real-to-sim 验证，仿真保住了它们真机 4 个任务的全部排序，分数误差在 10 个百分点内。</li>
-<li><b>为什么值得看</b>：给「怎么科学挑人形策略」提供了一把可复用的尺子，也印证分阶段打分比只看最终成功率有用得多。</li>
-<li><b>链接与开放</b>：<a class="ext" href="https://arxiv.org/abs/2612.41209" target="_blank" rel="noopener">arxiv.org/abs/2612.41209</a>；项目页 <a class="ext" href="https://engineai-robotics.github.io/Awaken/" target="_blank" rel="noopener">engineai-robotics.github.io/Awaken/</a></li>
+<article class="news"><div class="idx">2</div><div><h3>Gamma-Zero（γ₀）：从人类第一人称视频学会人形全身移动操作<span class="aid">2612.44265</span></h3><ul class="detail">
+<li><b>卡在哪</b>：人形一边走一边用手干活，难在腿和手必须持续配合；而真机全身遥操作示范又贵又慢，很难凑够规模。</li>
+<li><b>怎么做的</b>：抓住「同一个手-物交互，可以用很多种全身姿势完成」这一点，先从大规模人类第一人称操作视频学「手和物体怎么发生关系」，再让机器人反推全身怎么动。系统分三层：System 2 预测未来第一人称画面与交互轨迹，定出高层意图；System 1 据此生成协调的人形全身动作；System 0 用高频全身控制器把动作翻成电机指令。训练用了超过 11,000 小时、标注程度不一的第一人称示范；去噪时让 System 1 只通过交互状态间接看视觉上下文，避免两层互相抄近路。</li>
+<li><b>结果怎么读</b>：在人形移动操作题库 LocoManiLab 与 HumanoidArena 上表现有竞争力，尤其是「边走边持续操作」的任务；真机实验超过所有对比基线（摘要未给具体百分比）。</li>
+<li><b>为什么值得看</b>：入选 HF 12-29 热榜（6 赞），把「人类第一人称数据 → 人形全身动作」这条省示范成本的路线推进到大模型级。</li>
+<li><b>链接与开放</b>：<a class="ext" href="https://arxiv.org/abs/2612.44265" target="_blank" rel="noopener">arxiv.org/abs/2612.44265</a>；21 页技术报告，代码开放情况待核实。</li>
 </ul></div></article>
-<article class="news"><div class="idx">3</div><div><h3>YanLing：以接触为中心的人形技能学习<span class="aid">2612.41243</span></h3><ul class="detail">
-<li><b>卡在哪</b>：让人形靠一句话 + 一段人类示范学新活儿，物体位置一挪、桌面布局一换往往就失效。</li>
-<li><b>怎么做的</b>：不照抄人手轨迹，而是把任务抽象成「机器人与会动的物体之间发生了哪些接触」（手碰到冰箱把手、脚站稳再拉），用接触点指导重定向与物体条件控制。</li>
-<li><b>结果怎么读</b>：GRAB 数据集 47 类物体上，带引导的桌面复现完成 84.5%（153/181）；400 个布局请求生成 325 条合格示范，是直接迁移的 6.5 倍；Unitree G1 真机上物体被挪开 4cm 时，有物体反馈的开盖成功率 98.0%，没有反馈仅 21.6%，并连贯完成开冰箱、取罐、扔纸。</li>
-<li><b>为什么值得看</b>：「盯接触而不是盯关节角度」是人形技能泛化的务实思路，真机与代码都齐。</li>
-<li><b>链接与开放</b>：<a class="ext" href="https://arxiv.org/abs/2612.41243" target="_blank" rel="noopener">arxiv.org/abs/2612.41243</a>；<a class="ext" href="https://forgeai-robotics.github.io/YanLing/" target="_blank" rel="noopener">forgeai-robotics.github.io/YanLing/</a>，代码 <a class="ext" href="https://github.com/ForgeAI-Robotics/YanLing" target="_blank" rel="noopener">github.com/ForgeAI-Robotics/YanLing</a></li>
+<article class="news"><div class="idx">3</div><div><h3>Look Ahead Together, Act Locally：多台机器人共用一个「预测大脑」<span class="aid">2612.45387</span></h3><ul class="detail">
+<li><b>卡在哪</b>：多台机器人协同干活，集中式策略把「谁干什么」和「每只手怎么动」绑死，换一台或改个动作就得重训；分散式各管各的，又容易互相打架。</li>
+<li><b>怎么做的</b>：把「协同」和「执行」拆开。给所有机器人配一个共享的预测大脑，看完各自画面和一句指令后，对齐未来多视角 3D 特征，预演「大家合起来会怎样」，再给每台机器人下发引导；大脑冻结不动，单机器人策略各自独立适配，中途换掉某个执行策略也不用重训大脑或其他机器人。</li>
+<li><b>结果怎么读</b>：在 RoboFactory 多机协作题库平均成功率 86.8%，在 RoboTwin 2.0 双臂任务上 73.5%，均胜过集中式与分散式基线，并验证了模块化替换接口。</li>
+<li><b>为什么值得看</b>：HF 12-29 热榜具身类最高（26 赞），ICLR 2027 录用；对「多台机器人既要全局默契、又能单独维护」给了可复用架构。</li>
+<li><b>链接与开放</b>：<a class="ext" href="https://arxiv.org/abs/2612.45387" target="_blank" rel="noopener">arxiv.org/abs/2612.45387</a>；项目页 <code>look-ahead-together.github.io</code>。</li>
 </ul></div></article>
-<article class="news"><div class="idx">4</div><div><h3>SteerWBC：精确可控的人形全身控制<span class="aid">2612.40660</span></h3><ul class="detail">
-<li><b>卡在哪</b>：人形操作数据稀缺，人手、夹爪、其他机器人的示范却很多；要挪用这些示范，就需要一个能把「几个关键点轨迹」精确执行的全身控制器。以往要么全身协调但漂移好几厘米，要么末端准了身体却不协调。</li>
-<li><b>怎么做的</b>：用一个 masked Transformer 经强化学习只跟踪稀疏 6D 关键点（骨盆、头、手腕、脚踝），不强行模仿全身每个关节，并把朝向误差显式喂进去抑制整体漂移。</li>
-<li><b>结果怎么读</b>：1383 条未见过的移动操作轨迹（9.8 小时）上，手腕误差 7.0–7.2mm，比对比方法 Anchor 1 小近 3 倍、比 ScaleBFM 小约 7 倍——7mm 大致是一个手指宽；真机 G1 验证可直接重放其他本体的示范。</li>
-<li><b>为什么值得看</b>：把「毫米级精度」和「全身平衡协调」同时拿到，适合当上层视觉策略的执行层。</li>
-<li><b>链接</b>：<a class="ext" href="https://arxiv.org/abs/2612.40660" target="_blank" rel="noopener">arxiv.org/abs/2612.40660</a></li>
+<article class="news"><div class="idx">4</div><div><h3>Agent2Body：让写代码的语言智能体直接指挥人形全身<span class="aid">2612.43096</span></h3><ul class="detail">
+<li><b>卡在哪</b>：Codex、OpenCode 这类为软件而生的智能体很会推理和写代码，但没身体、也不懂机器人关节；传统做法得专门训一套视觉-语言-动作（VLA）策略。</li>
+<li><b>怎么做的</b>：在智能体和全身控制器之间加一层操作系统 Agent2Body，把机器人能力包装成几条短命令（走、蹲、双手操作）、按需回传画面与距离，并且每做完一个动作给一张「回执」：走了多远、还差什么、手指感觉到什么。智能体据此看结果、改计划，既不做机器人专项训练，也不写任务专用代码。</li>
+<li><b>结果怎么读</b>：在 LocoManiLab 的 234 项任务上，GPT-6.3 Astra 配 Codex 解出 163 项，最强 VLA 模型 XR-1 为 129 项；更关键的是从熟悉任务换到没见过的任务时，XR-1 成功率从 86.0% 掉到 33.3%，而智能体只从 70.0% 微降到 68.3%，还解出四个 VLA 都做不到的 76 项新任务中的 49 项；163 次成功中有 113 次包含它自己发现并纠正的错误。</li>
+<li><b>为什么值得看</b>：「通用智能体 + 好用的机器人接口」在泛化上明显压过专用策略，且支持三个语言模型、两个智能体框架（含可在本地跑的开放权重模型）——软件侧的进步会自动变成机器人能力。</li>
+<li><b>链接与开放</b>：<a class="ext" href="https://arxiv.org/abs/2612.43096" target="_blank" rel="noopener">arxiv.org/abs/2612.43096</a>；接口开放情况待核实。</li>
 </ul></div></article>
-<article class="news"><div class="idx">5</div><div><h3>EmbodiedPerf：具身 AI 执行效率的系统级基准<span class="aid">2612.40954</span></h3><ul class="detail">
-<li><b>卡在哪</b>：机器人上的算力和电量都很紧，但现有评测常只看模型推理快不快，忽略高层策略和底层控制抢同一块 GPU 时的互相拖累，导致效率数字没法横向比。</li>
-<li><b>怎么做的</b>：建立统一的效率「秤」，覆盖操作、全身控制与高低层共执行，横跨服务器与边缘设备（Jetson Thor / Orin、H100），同时记录推理时延、任务级时延和能耗；据此做了共享 GPU 的调度运行时 Policy Backbone。</li>
-<li><b>结果怎么读</b>：Jetson Thor 上控制指令 P99 延迟（最慢的 1% 请求）最多降 5.8 倍，人形控制器闭环仿真的落地成功数从 50 次中的 28 次升到 47 次。</li>
-<li><b>为什么值得看</b>：具身落地光比成功率不够，还得算得起账；这篇是少数把系统层成本量化的工作。</li>
-<li><b>链接与开放</b>：<a class="ext" href="https://arxiv.org/abs/2612.40954" target="_blank" rel="noopener">arxiv.org/abs/2612.40954</a>；项目页 <a class="ext" href="https://wan-research-group.github.io/EmbodiedPerf/" target="_blank" rel="noopener">wan-research-group.github.io/EmbodiedPerf/</a></li>
+<article class="news"><div class="idx">5</div><div><h3>XMan-VLA：真正进零售亭无人值守卖饮料的人形 VLA<span class="aid">2612.44350</span></h3><ul class="detail">
+<li><b>卡在哪</b>：把 VLA 装到人形上，要同时解决身体结构对齐、认准货架商品、出错后自己恢复；实验室演示和全天无人营业是两回事。</li>
+<li><b>怎么做的</b>：在 AgiBot X2 上分三阶段：① 先用不带图像的语言条件运动数据，把策略对齐到 X2 的关节结构；② 再用机器人示范微调，加「目标区域」监督、动作合法性掩码和运动学约束；③ 把动作分块（一次输出一小段连续动作）与观测时间戳对齐，用 DAggER（数据集聚合：让专家在策略跑偏时补示范）引入纠错，并在线用强化学习练一个抓取专家。</li>
+<li><b>结果怎么读</b>：仿真 X-sim 里，带真值目标框的 XMan-VLA 取指定饮料 100 次成功 98 次，直接微调只有 40 次；成功任务平均耗时从 24.0 秒降到 12.6 秒。更硬的是真机数字：已在中国 4 个以上城市的零售亭商用，靠在线商品定位，在超过 10,000 次真实顾客请求中完成 98%，无需操作员介入。</li>
+<li><b>为什么值得看</b>：这批论文里少见的「有规模商用真机数据」的证据，三阶段配方也把工程细节交代得比较实在。</li>
+<li><b>链接与开放</b>：<a class="ext" href="https://arxiv.org/abs/2612.44350" target="_blank" rel="noopener">arxiv.org/abs/2612.44350</a>；代码开放情况待核实。</li>
 </ul></div></article>
-<article class="news"><div class="idx">6</div><div><h3>JevBot：不生成文本的高效机器人使用智能体<span class="aid">2612.38446</span></h3><ul class="detail">
-<li><b>卡在哪</b>：用大模型当「机器人操作员」时，常见做法是让它写长篇推理再决定下一步，一次决策好几秒，真机等不起。</li>
-<li><b>怎么做的</b>：训练一个完全不输出文字的决策模型，每轮一次前向回答 8 道关于「手臂下一帧关键位置」的选择题，再交给运动规划器执行；先用示范做监督，再让模型自己在仿真里试错、按成败做强化学习。</li>
-<li><b>结果怎么读</b>：RLBench-18 成功率 59.1%，单张 A800 上每轮 0.331 秒；真机 120 次尝试成功 100 次。</li>
-<li><b>为什么值得看</b>：「不说话、直接选动作」是绕开推理延迟的一条实用路线，代码开源。</li>
-<li><b>链接与开放</b>：<a class="ext" href="https://arxiv.org/abs/2612.38446" target="_blank" rel="noopener">arxiv.org/abs/2612.38446</a>；<a class="ext" href="https://github.com/AIGeeksGroup/JevBot" target="_blank" rel="noopener">github.com/AIGeeksGroup/JevBot</a></li>
+<article class="news"><div class="idx">6</div><div><h3>BEHAVIOR Humanoid：50 项全身家务题库，最强策略只完成约三分之一<span class="aid">2612.44088</span></h3><ul class="detail">
+<li><b>卡在哪</b>：现有人形评测要么任务少、要么把上下半身拆开测，缺少「腿脚和手一起干一长串家务」的统一尺子，进步很难量化。</li>
+<li><b>怎么做的</b>：斯坦福团队做了 50 项多阶段日常任务，覆盖 5 个场景，用专门的任务定义语言 BHDDL 描述、可随机更换物体与光照；再用 SONIC 全身控制器遥操作录下每任务 200 条、合计约 160.5 小时示范，数据集与源码公开。</li>
+<li><b>结果怎么读</b>：测了多个主流视觉-运动策略，多任务一起训练确实比单任务训练平均成功率高，但<b>最好的策略也只完成约三分之一的尝试</b>；换成没见过的物体、纹理、光照或搬到真机时尤其脆弱；用 GPT-6.3 Astra 搭的智能体配 SONIC 同样很少成功。</li>
+<li><b>为什么值得看</b>：与上一期 AWKN-Mark 互为补充，用一把公开的大尺子量出「人形全身长程任务离能用还差多远」，是给热度降温的清醒剂。</li>
+<li><b>链接与开放</b>：<a class="ext" href="https://arxiv.org/abs/2612.44088" target="_blank" rel="noopener">arxiv.org/abs/2612.44088</a>；项目页 <code>behavior-humanoid.stanford.edu</code>，数据集与代码开放。</li>
 </ul></div></article>
-<article class="news"><div class="idx">7</div><div><h3>WEDex：前沿模型能真机双手五指操作吗？<span class="aid">2612.40532</span></h3><ul class="detail">
-<li><b>卡在哪</b>：大模型在仿真里操控双臂五指手看着不错，但真机上到底行不行、稳不稳，缺一把统一尺子。</li>
-<li><b>怎么做的</b>：搭真机基准：机器人两只五指手，每个模型看到同样的 3 路摄像头画面 + 文字状态，通过工具调用定位点、移动手臂、捏合手指；测 7 个前沿模型、33 个任务、4305 次试验，人工按步骤评分。</li>
-<li><b>结果怎么读</b>：最强的 GPT-6.3 Astra 成功率 45.2%，最弱 4.8%；最强的模型解出过 22 个任务，但只有 5 个能做到十次全成；超 40% 的试验连一个评分步骤都没完成，最常见卡点是「拿着的物体去作用另一个物体」（如钥匙插进锁孔）。</li>
-<li><b>为什么值得看</b>：它把「偶尔做成」和「稳定做成」的差距摊开给你看，是判断灵巧手 + 大模型离实用多远的一份体检报告。</li>
-<li><b>链接</b>：<a class="ext" href="https://arxiv.org/abs/2612.40532" target="_blank" rel="noopener">arxiv.org/abs/2612.40532</a></li>
+<article class="news"><div class="idx">7</div><div><h3>把 π0.5 跑到 60 Hz：单张消费级显卡上的实时灵巧操作<span class="aid">2612.42549</span></h3><ul class="detail">
+<li><b>卡在哪</b>：π0.5 是热门开源 VLA，但默认推理节奏慢；碰到「把东西抛起来再接住」这种几百毫秒内就要改主意的任务，模型算得过来、手臂跟不上也白搭。</li>
+<li><b>怎么做的</b>：只做监督微调与推理优化，不搞在线训练、不堆分布式算力。优化模型和推理栈，把单次端到端推理的 P50 延迟（一半请求不超过它）压到 9.64 毫秒；传感器、推理、控制器统一挂在一个固定系统时钟上，每个控制周期就发一次新请求；再配一套低延迟机械臂控制器，指令跟踪 P50 延迟 25.2 毫秒。</li>
+<li><b>结果怎么读</b>：在 RTX 5090 上把 π0.5 的重规划频率提到每秒 60 次（约每 16.7 毫秒一次）；在人形双臂工作站配 20 自由度灵巧手上，只靠监督微调练出的策略在 23,414 次抛接中成功 99.7%。</li>
+<li><b>为什么值得看</b>：「模型够快 + 执行链路够快」同时打通，才谈得上动态操作；方案扎根消费级显卡，复现门槛比集群方案低得多。</li>
+<li><b>链接与开放</b>：<a class="ext" href="https://arxiv.org/abs/2612.42549" target="_blank" rel="noopener">arxiv.org/abs/2612.42549</a>；19 页技术报告，代码开放情况待核实。</li>
 </ul></div></article>
-<article class="news"><div class="idx">8</div><div><h3>η₀（ETA0）：27B 机器人使用智能体<span class="aid">2612.40976</span></h3><ul class="detail">
-<li><b>卡在哪</b>：让通用大模型直接当机器人操作员，到底要多厚的真机数据？真机贵，能不能主要靠仿真练出来？</li>
-<li><b>怎么做的</b>：发布 27B 模型 η₀ 与统一接口 OpenETA，模型看到目标后自己决定「先测什么、再怎么动」，依据每次动作结果改计划。关键实验是只用 LIBERO 38 个任务的 2083 条成功仿真轨迹微调、不掺真机，再看能否直接上真机。</li>
-<li><b>结果怎么读</b>：纯仿真版本把 RoboCasa 厨房任务成功率从 25.0% 提到 50.4%；真机 Franka 臂上目标在抓取途中被移走也能 5/5 找回并放进托盘，LIBERO 达 85.5%（接近混入真机数据的 88.5%）；加了真机数据后 Franka 29/30，还能协调双臂。</li>
-<li><b>为什么值得看</b>：对「真机数据是不是必须海量」给了偏乐观的实证，且代码与模型权重都公开。</li>
-<li><b>链接与开放</b>：<a class="ext" href="https://arxiv.org/abs/2612.40976" target="_blank" rel="noopener">arxiv.org/abs/2612.40976</a>；<a class="ext" href="https://github.com/OpenMOSS/OpenETA" target="_blank" rel="noopener">github.com/OpenMOSS/OpenETA</a>，模型见 HF 的 OpenMOSS-Team 合集</li>
+<article class="news"><div class="idx">8</div><div><h3>Hi-AM：0.9B 参数的紧凑世界动作模型，跑赢 6B 大模型<span class="aid">2612.44425</span></h3><ul class="detail">
+<li><b>卡在哪</b>：世界动作模型（WAM）通常背着巨大的视频生成底座，既慢又难塞进机器人本机；为提速而砍模型，又常把抗干扰能力一起砍掉。</li>
+<li><b>怎么做的</b>：不再预测视频像素，而是在冻结视觉编码器的「语义特征空间」里预测未来，让主干专心学时间变化；用深而窄的 DiT 主干配一个浅而宽的速度预测头，推理时把预测头丢掉省算力；再用单步未来条件与少步去噪、按动作损失给视觉 token 加权，让动作分支盯住与指令和机器人状态相关的画面。</li>
+<li><b>结果怎么读</b>：仅 0.9B 参数、没有视频生成或具身预训练，在加了干扰的 LIBERO-Plus 上以 2 步去噪拿到 68.1%，超过 6B 的 Fast-WAM（53.8%）和 6B 预训练的 OpenWAM-α（67.7%）；加上多源具身预训练后升到 82.2%，参数量不变；两套真机双足人形任务分别 85% 与 70%，靠机载算力实时运行。</li>
+<li><b>为什么值得看</b>：给「要上真机就得瘦身」提供了不牺牲鲁棒性的具体做法，也说明预测目标选得对比单纯堆参数更关键。</li>
+<li><b>链接与开放</b>：<a class="ext" href="https://arxiv.org/abs/2612.44425" target="_blank" rel="noopener">arxiv.org/abs/2612.44425</a>；代码开放情况待核实。</li>
 </ul></div></article>
-<article class="news"><div class="idx">9</div><div><h3>PPATO：带跟踪策略先验的全身轨迹优化<span class="aid">2612.41247</span></h3><ul class="detail">
-<li><b>卡在哪</b>：把人的全身动作搬给机器人时，只要涉及和物体互动就很难：既要站稳，又要让手和物体对得上，优化器容易顾此失彼。</li>
-<li><b>怎么做的</b>：往优化循环里塞进一个现成的「运动跟踪策略」当先验——先由它负责站稳和身体姿态，优化器就能专心处理物体交互，搜索空间小很多。</li>
-<li><b>结果怎么读</b>：全身人机物交互重定向的成功率 87.2%（论文报告口径）。</li>
-<li><b>为什么值得看</b>：思路很工程友好，不重造全套优化，用现成控制策略给优化器托底，适合自动化生产人形示范数据。</li>
-<li><b>链接</b>：<a class="ext" href="https://arxiv.org/abs/2612.41247" target="_blank" rel="noopener">arxiv.org/abs/2612.41247</a></li>
+<article class="news"><div class="idx">9</div><div><h3>η₀-RL：纯仿真强化学习练出的机器人使用智能体<span class="aid">2612.45317</span></h3><ul class="detail">
+<li><b>卡在哪</b>：第 1 期报过 η₀（2612.40976），靠少量仿真示范微调加真机数据；这次要回答更激进的问题——完全不要人类的机器人示范，只靠在仿真里试错，能不能练出跨本体、跨环境的机器人使用智能体（RUA）？</li>
+<li><b>怎么做的</b>：以 Qwen3.8-27B 为底，用 RLVR（可验证奖励强化学习：只按「任务成没成」这类能自动判定的结果给奖励）在仿真中训练；把透明的机器人环境接到通用代码智能体框架里，配自动轨迹与环境审计，让模型自身的推理、写代码和工具调用能力在闭环物理反馈中被反复校正。</li>
+<li><b>结果怎么读</b>：多个仿真题库的平均成功率从 11.2% 提到 79.3%；换到没见过的扰动、代码框架、新仿真器乃至真实机器人（含没见过的双臂本体）都能零样本迁移，还自发出现「物理自我调试」行为，通用空间推理与代码能力也优于底座模型。</li>
+<li><b>为什么值得看</b>：这是第 1 期 η₀ 路线的明确升级——从「仿真示范 + 少量真机」走向「纯仿真试错」；若可复现，会进一步削弱对海量真机示范的依赖。</li>
+<li><b>链接与开放</b>：<a class="ext" href="https://arxiv.org/abs/2612.45317" target="_blank" rel="noopener">arxiv.org/abs/2612.45317</a>；OpenETA 团队技术报告，代码与权重开放情况待核实。</li>
 </ul></div></article>
-<article class="news"><div class="idx">10</div><div><h3>Uspace：单一原生多模态大模型统一流式空间推理与 3D 重建<span class="aid">2612.41456</span></h3><ul class="detail">
-<li><b>卡在哪</b>：机器人理解视频里的空间关系，过去是两套模型各管一摊：3D 重建模型只算深度和相机位姿、不会回答问题；多模态大模型会回答，但几何信息要么没有、要么得外挂模块。</li>
-<li><b>怎么做的</b>：让模型在单次前向里从自身隐状态直接解码每帧深度与相机位姿，同时回答空间问题、决定何时开口；再加一个叫 StreamLink 的早期时序视觉编码器，让当前帧先和过去帧建立联系再进入模型。</li>
-<li><b>结果怎么读</b>：4B 版本在 Co3Dv2 相机位姿上追平专做流式重建的 CUT3R、KITTI 视频深度上超过它；同一套权重在 VSI-Bench 拿 74.2（对比模型中最好），回答时机准确率 96.1%，单卡每帧约 33ms。</li>
-<li><b>为什么值得看</b>：HF 12-28 榜首（60 赞），是「几何重建与空间推理合进一个模型」的信号，对需要实时理解三维环境的具身系统有直接参考价值。</li>
-<li><b>链接</b>：<a class="ext" href="https://arxiv.org/abs/2612.41456" target="_blank" rel="noopener">arxiv.org/abs/2612.41456</a>；HF 页 <a class="ext" href="https://huggingface.co/papers/2612.41456" target="_blank" rel="noopener">huggingface.co/papers/2612.41456</a></li>
+<article class="news"><div class="idx">10</div><div><h3>真机 VLA 评测的「有效样本量」：你以为的 240 次试验，可能只有约 100 次独立信息<span class="aid">2612.41997</span></h3><ul class="detail">
+<li><b>卡在哪</b>：真机机器人论文常报「做了几百次操作、成功率多少」，读者默认每次操作互相独立、直接套公式算误差；但同一轮任务里连续抓同一个物体，成败高度相关， trial 数一多就容易把结论说得过准。</li>
+<li><b>怎么做的</b>：作者公开 PhAIL v1.0 的盲随机协议逐条数据（4 个 VLA、4 个物体、每次放置的时间戳），把「同一轮里相邻动作的相关性」真正量出来，并提出按有效样本量报告成功率的四级标准与预算公式。</li>
+<li><b>结果怎么读</b>：单个格子里，225–240 次操作折算后只有 72–139 次独立观测（少 1.5–3.4 倍）；30 轮任务的精度只相当于 9–20 轮独立试验。要支撑「两臂差 5 个百分点」这类结论，标准建议每格中位数约 311 轮，而若误当独立只需 127 轮——差 2.4 倍。作者还部分复现了原实验：指标排序对得上，绝对数值对不上。</li>
+<li><b>为什么值得看</b>：不是新模型，却是读所有真机成功率数字前该先装的一副「眼镜」，尤其适合判断「提升 3 个点到底算不算数」。</li>
+<li><b>链接与开放</b>：<a class="ext" href="https://arxiv.org/abs/2612.41997" target="_blank" rel="noopener">arxiv.org/abs/2612.41997</a>；附录含 EEO-ERS 报告标准，逐条数据存于 Zenodo（doi:10.5281/zenodo.25606951）。</li>
 </ul></div></article>
 <div class="sec-intro"><span class="big">一句话速览</span><span class="sub"></span><span class="rule"></span></div>
-<ul class="quick"><li><b>LatentBFM</b>（2612.39159）：把通用控制大模型（BFM＝可被提示完成多种控制目标）里的「对比学习」换成「预测未来状态」，实现零样本人形全身控制</li><li><b>Hi-H2H</b>（2612.40758）：用可穿戴设备同步采人做任务时的第一人称视频与全身/手部动作，把「人类数据」插在预训练和真机微调之间，省下昂贵的机器人遥操作</li><li><b>SSPARC</b>（2612.39819）：把在线陆续到达的多条语言指令直接翻译成可执行的全身动作，支持边做边插新指令并带跌倒恢复</li><li><b>ReTone</b>（2612.38709）：练好的运动跟踪器换到老化、变载、有延迟的关节上会失准，这篇不改跟踪器、自适应调节关节「软硬」（阻抗）来兜住</li><li><b>MF-OPD</b>（2612.41128）：把「在策略蒸馏」首次用到 flow-based VLA（用连续流生成动作的一类模型）上，解决多任务后训练难</li><li><b>SplatWorlds</b>（2612.40948）：用 3DGS 批量造逼真操作环境，单卡 3.2 秒生成一个新场景；π0.5 真机成功率 72.2%→91.1%（AAAI 2027）</li><li><b>GRAM</b>（2612.40603）：指出 VLA 靠「预测未来画面」走捷径、换布局就泛化不好，改为显式建模物体间几何关系再出动作（小鹏机器人）</li><li><b>Motion World Models</b>（2612.41448）：不只预测未来画面，还同时预测像素怎么动、物体多远，把这些信息喂给动作模块</li><li><b>PrintTac</b>（2612.39576）：3D 打印 + 磁力计做 35 美元以下、5 分钟装好的触觉指尖，让不同机器人采的触觉数据更易复用</li><li><b>HOI-World</b>（2612.40471）：给一张起始图和一句指令，同时生成后续视频与手部-物体 4D 点云（每点带时间对应），改善接触一致性、减少穿模</li></ul>
+<ul class="quick"><li><b>MimicDuo</b>（2612.45358）：把可微物理求解器与策略训练一起设计，单张 RTX 5090 上 85 秒就超过同样时间的最快「世界模型基线」，约 15 分钟练完 129,514 条人体动作且零摔倒，全局误差低 30%</li><li><b>POINSOT</b>（2612.42774）：用「骨盆 + 两掌 + 两脚踝」五个点当统一接口，纯仿真造示范微调 π0.5，楼梯轨迹成功率 98.9% 对直接预测隐状态的 40.9%，Unitree G1 真机可上楼取物（代码将开源）</li><li><b>PointmapVLA</b>（2612.43639）：用「点图」（给画面每个像素标三维坐标）配 21.03 万条机器人示范与 1070 万条空间问答做预训练，LIBERO 99.0%、LIBERO-Plus 92.4%、RoboCasa 78.2%（ICLR 2027）</li><li><b>S²Ctrl</b>（2612.45130）：VLA 边执行动作、另一个视觉语言模型在旁异步「往前想」，只加 171 万参数且不打断控制环，一万组配对试验平均提升 3.31 个百分点，有害干预减少 90.4%</li><li><b>CAPO</b>（2612.44465）：把人手纠正变成价值学习与策略更新，六个真机操作任务平均自主成功率 93.3%、人工介入率最低</li><li><b>FARVLA</b>（2612.43532）：先「真机→仿真→真机」对齐力反馈，再在仿真里只训一个残余修正策略，四项主力任务仿真 86.0%、真机 72.0%，比最强基线分别高 22.5 与 6.0 个百分点</li><li><b>TouchOrPose</b>（2612.44071）：审计「看视频预测触摸力度」的模型到底懂不懂力，发现给每只手贴一张固定压力图就能拿到最强模型 66% 的分数；99,374 对同姿势不同力度样本上 HOPE / TouchAnything 判对 70% / 75%（HF 3 赞，工具开源）</li><li><b>Code2World2Action</b>（2612.42338）：先让代码智能体在单张 RGB-D 图像建的物理孪生里把程序试通，再生成「孪生视频」引导 WAM，七项未见 RoboTwin 2.0 任务平均 61.6%（人类视频引导为 54.6%），真机 30 次放新罐头成 24 次（HF 5 赞）</li><li><b>Inverse Forcing</b>（2612.44619）：让世界动作模型一边预测未来、一边用自己预测的未来反推重建当前画面，逼它学到物理规律；在 5 种不同 WAM 上只做后训练即稳定提升，推理零额外开销（代码与权重开源）</li><li><b>JoyBench 1.0</b>（2612.41875）：20 项多阶段家务仿真题库配 1000 多小时第一人称人类示范，最强基线 π0.5 总成功率仅 15.1%，所有方法都没完成任何移动操作任务</li></ul>
 <div class="sec-intro"><span class="big">今日观察</span><span class="sub"></span><span class="rule"></span></div>
-<div class="extra-box"><h4>今日观察</h4><p>这批人形论文有个共同味道：不再只炫「能做一个动作」，而是在补基础设施——怎么打分（AWKN-Mark）、怎么算账（EmbodiedPerf）、怎么把人手示范挪过来（SteerWBC / YanLing / PPATO）、怎么兜住硬件老化（ReTone）。这是从演示走向可交付的迹象。路线层面有两股力量值得盯：「先想象未来画面」的世界模型路线拿到了更干净的对照证据（WAM vs VLA、Motion World Models）；不走传统 VLA、直接用大模型做决策的路线在提速（JevBot、η₀）。冷静剂是 WEDex：双五指手真机最高 45.2% 且很难稳定复现，别被「大模型已经会干活」的标题带跑。</p></div>
+<div class="extra-box"><h4>今日观察</h4><p>这一批补漏论文把三条线都往前推了一大步。<b>第一条是世界模型规模化与瘦身并行</b>：Mochi 2 用 45B 稀疏 MoE 把「预测下一帧」推到零样本跨本体控制，Gamma-Zero 用 11,000 小时人类第一人称视频喂人形全身，另一边 Hi-AM 用 0.9B 在抗干扰题库上反超 6B、Inverse Forcing 给现有 WAM 加一层免费的后训练约束——「大底座」和「上机瘦身子」不再互相排斥。<b>第二条是接口化智能体路线继续抬头</b>：Agent2Body 让软件智能体靠短命令和「动作回执」直接管人形，η₀-RL 纯靠可验证奖励的仿真试错把成功率从 11.2% 拉到 79.3%，Code2World2Action 则让代码先在物理孪生里试通再交给世界模型。<b>第三条是落地与量尺同时收紧</b>：XMan-VLA 给出了 10,000+ 次真实顾客请求 98% 完成的商用数字，π0.5 被推到 60Hz 能接住抛来的物体；但 BEHAVIOR Humanoid 上最强策略约三分之一、JoyBench 上 π0.5 仅 15.1%、TouchOrPose 揭示「看视频猜力度」可能只是在看手姿、有效样本量论文指出常见真机试验数被高估 1.5–3.4 倍。一句话：「能做演示」和「稳定交付」之间，正在被更诚实的尺子量化出来。</p></div>
 <div class="sec-intro"><span class="big">建议深读</span><span class="sub"></span><span class="rule"></span></div>
-<div class="extra-box"><h4>建议深读</h4><p>2612.41454（先搞清路线之争）→ 2612.41209（再搞清怎么评）。按需展开全文笔记，不默认读 PDF。</p></div>
+<div class="extra-box"><h4>建议深读</h4><p>2612.44398（看世界模型规模化的能力上限）→ 2612.41997（再回头校准真机成功率数字该怎么读）。按需展开全文笔记，不默认读 PDF。</p></div>
 <div class="sec-intro"><span class="big">待核实区</span><span class="sub"></span><span class="rule"></span></div>
 <div class="extra-box"><h4>待核实区</h4><ul class="detail">
-<li>本期全部结论均来自 arXiv 摘要与 HF 页面，未展开 PDF 全文；WEDex「GPT-6.3 Astra」等模型名称与数值以论文摘要口径为准，尚未做正文复核。</li>
-<li>2612.40471（HOI-World）来自 HF 热榜、未命中本轮 arXiv 检索，作者与发布日期以 HF 页面为准。</li>
+<li>本期全部结论均来自 arXiv 摘要与 HF 12-29 热榜快照，未展开 PDF 全文；Mochi 2、Gamma-Zero、XMan-VLA、Hi-AM、Agent2Body、η₀-RL 的权重与代码开放状态摘要未明确，以官方页面为准。</li>
+<li>Mochi 2 的 WorldJudge / MolmoSpaces 排名与数值、XMan-VLA 的「10,000+ 次真实请求 98%」均为论文自报口径，尚无第三方复现。</li>
+<li>arXiv API 截至本次采集尚未索引 12-29 新公告批次（最新提交时间 2026-12-28T18:59Z），故本期窗口为 12-25 至 12-28 提交的补漏合并期；12-29 批次待下一期核对并入。</li>
 </ul></div>
 <div class="sec-intro"><span class="big">明日关注</span><span class="sub"></span><span class="rule"></span></div>
 <div class="extra-box"><h4>明日关注</h4><ol>
-<li>2612.41454 的代码仓库 <code>WAM-vs-VLA</code> 是否提供完整训练配置，便于判断结论可复现性。</li>
-<li>人形评测方向是否出现更多与真机一致的仿真基准（跟进 AWKN-Mark 的 real-to-sim 校验思路）。</li>
-<li>用户对本期的「有用 / 不相关」标注，用于周五调整关键词与权重。</li>
+<li>12-29 公告批次进入 arXiv API 后，核对是否有新提交需要并入下一期，并确认 12-30 是否恢复常规一日窗口。</li>
+<li>Mochi 2 是否公开权重与推理代码，以及 WorldJudge / MolmoSpaces 榜单细节能否支撑零样本结论。</li>
+<li>用户对本期的「有用 / 不相关」标注，用于周五复盘调整关键词与权重。</li>
 </ol>
 <p>---</p></div><footer><span>内容摘编自 arXiv / HuggingFace Papers 公开摘要，关键数字以论文原文为准</span><span><a class="ext" href="https://github.com/chyin/ResearchRadar" target="_blank" rel="noopener">chyin/ResearchRadar</a></span></footer></div></body></html>

@@ -66,4 +66,14 @@ footer{margin-top:40px;padding-top:14px;border-top:1px solid var(--line);font-si
 <li><b>关节阻抗</b>：关节的「软硬程度」；偏硬扛得住负载，偏软能缓冲延迟和碰撞，调不好就抖或跟不上。</li>
 <li><b>3DGS（3D 高斯泼溅）</b>：把场景快速重建为高质量 3D 表示的技术，这里用来批量生成逼真的训练环境。</li>
 <li><b>行为基础模型（BFM）</b>：一个可被「提示」去完成摆姿势、跟踪动作、按奖励优化等多种目标的通用控制大模型。</li>
-<li><b>常用测试题库</b>：LIBERO、RoboTwin、RoboCasa、RLBench 是机器人操作的标准题库（多为仿真、部分真机），成功率只有在同一题库同一设定下才可比；VSI-Bench 考空间推理，Co3Dv2 / KITTI 是三维重建与深度数据集。</li></ul></details><div class="sec-intro"><span class="big">往期归档</span><span class="rule"></span></div><div class="arch-item"><h3><a href="2026-12-28.html">2026-12-28（周一）· 第 1 期</a></h3><p>人形全身控制补齐评测与部署基础设施，世界模型路线拿到更干净的对照证据。</p><div class="meta">整理时间：2026-12-28 17:30</div></div><footer><span>内容摘编自 arXiv / HuggingFace Papers 公开摘要，关键数字以论文原文为准</span><span><a class="ext" href="https://github.com/chyin/ResearchRadar" target="_blank" rel="noopener">chyin/ResearchRadar</a></span></footer></div></body></html>
+<li><b>常用测试题库</b>：LIBERO、RoboTwin、RoboCasa、RLBench 是机器人操作的标准题库（多为仿真、部分真机），成功率只有在同一题库同一设定下才可比；VSI-Bench 考空间推理，Co3Dv2 / KITTI 是三维重建与深度数据集。</li>
+<li><b>RUA（机器人使用智能体）</b>：不专门训一套机器人动作模型，而是让通用大模型或代码智能体把机器人当「工具」，靠调用接口、看返回结果来分步干活。</li>
+<li><b>MoE（混合专家）</b>：大模型内部分成多个专司法子网络，每次只唤醒一小部分；总参数可以很大，但单次计算量和耗时明显小于同规模稠密模型。</li>
+<li><b>RLVR（可验证奖励强化学习）</b>：用「任务到底成没成」这类能自动判定对错的信号当奖励来练模型，不需要人工逐条打分。</li>
+<li><b>第一人称（egocentric）数据</b>：从人眼或头戴相机视角录下的干活视频，采集便宜、量大，但缺关节角度和按压力度，需要换算才能给机器人用。</li>
+<li><b>物理孪生</b>：把真实桌面/房间连同物体建出可跑物理仿真的数字副本，先在里面把动作试通，再把结果交给真机或世界模型。</li>
+<li><b>有效样本量</b>：同一条示范里连续动作彼此相关，不能把每个动作都当成一次独立试验；折算出来的「真正独立样本数」才决定成功率的可信度。</li>
+<li><b>点图（pointmap）</b>：给画面里每个像素标出它在三维空间的位置，让模型直接拿到「物体离我多远、往哪偏」的几何信息，而不是只靠图像猜。</li>
+<li><b>P50 / P99 延迟</b>：P50 是一半请求能在这么快内完成；P99 是 99% 的请求不超过它，代表最慢那 1% 的门槛，实时控制更在意 P99。</li>
+<li><b>DAggER（数据集聚合）</b>：让专家在策略自己跑偏、快要出错的状态下补示范，避免模型只见过「一路正确」的轨迹。</li></ul></details><div class="sec-intro"><span class="big">往期归档</span><span class="rule"></span></div><div class="arch-item"><h3><a href="2026-12-30.html">2026-12-30（周三）· 第 2 期</a></h3><p>世界模型迈向通用零样本控制，人形落地与评测尺子同步收紧。</p><div class="meta">整理时间：2026-12-30 00:25</div></div>
+<div class="arch-item"><h3><a href="2026-12-28.html">2026-12-28（周一）· 第 1 期</a></h3><p>人形全身控制补齐评测与部署基础设施，世界模型路线拿到更干净的对照证据。</p><div class="meta">整理时间：2026-12-28 17:30</div></div><footer><span>内容摘编自 arXiv / HuggingFace Papers 公开摘要，关键数字以论文原文为准</span><span><a class="ext" href="https://github.com/chyin/ResearchRadar" target="_blank" rel="noopener">chyin/ResearchRadar</a></span></footer></div></body></html>

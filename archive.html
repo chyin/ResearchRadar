@@ -75,5 +75,14 @@ footer{margin-top:40px;padding-top:14px;border-top:1px solid var(--line);font-si
 <li><b>有效样本量</b>：同一条示范里连续动作彼此相关，不能把每个动作都当成一次独立试验；折算出来的「真正独立样本数」才决定成功率的可信度。</li>
 <li><b>点图（pointmap）</b>：给画面里每个像素标出它在三维空间的位置，让模型直接拿到「物体离我多远、往哪偏」的几何信息，而不是只靠图像猜。</li>
 <li><b>P50 / P99 延迟</b>：P50 是一半请求能在这么快内完成；P99 是 99% 的请求不超过它，代表最慢那 1% 的门槛，实时控制更在意 P99。</li>
-<li><b>DAggER（数据集聚合）</b>：让专家在策略自己跑偏、快要出错的状态下补示范，避免模型只见过「一路正确」的轨迹。</li></ul></details><div class="sec-intro"><span class="big">往期归档</span><span class="rule"></span></div><div class="arch-item"><h3><a href="2026-12-30.html">2026-12-30（周三）· 第 2 期</a></h3><p>世界模型迈向通用零样本控制，人形落地与评测尺子同步收紧。</p><div class="meta">整理时间：2026-12-30 00:25</div></div>
+<li><b>DAggER（数据集聚合）</b>：让专家在策略自己跑偏、快要出错的状态下补示范，避免模型只见过「一路正确」的轨迹。</li>
+<li><b>System0 / System1 / System2（三层分工）</b>：System2 管高层理解与规划，System1 是出动作的策略模型，System0 是把动作意图翻译成电机指令的底层执行层；换机器人本体时，往往最先卡在 System0。</li>
+<li><b>自由度（DoF）</b>：机器人能独立运动的关节或方向数量；自由度越多越灵活也越难控，人形单只五指手常见 20 多个自由度。</li>
+<li><b>NFE（网络函数评估次数）</b>：生成式模型为出一次结果要反复跑多少遍网络；从 10 次降到 1.6 次，大致意味着同等质量下算力省到六分之一。</li>
+<li><b>接触密集操作</b>：成败取决于手与物体持续受力、摩擦与遮挡的任务（擦桌子、插插头、拧盖），光靠摄像头常常判断不了接触状态。</li>
+<li><b>原语控制</b>：把动作拆成「抓、捏、推」这类基本动作单元来指挥，而不是逐关节报角度；更省示范也更容易换本体。</li>
+<li><b>RoPE（旋转位置编码）</b>：给序列每个位置标上顺序和空间坐标的编码方法；3D Action RoPE 让动作查询与三维视频网格用同一套坐标，跨模态对齐更准。</li>
+<li><b>JEPA（联合嵌入预测架构）</b>：不重建未来像素、只在压缩特征空间预测未来的世界模型思路，省算力、更聚焦于「变了什么」。</li>
+<li><b>Spearman 相关性 / Best-of-N</b>：Spearman 衡量两套打分排序是否一致，不等于第一名选得对；Best-of-N 是从 N 次候选结果里挑最好的一次，相当于给模型加「挑选预算」。</li></ul></details><div class="sec-intro"><span class="big">往期归档</span><span class="rule"></span></div><div class="arch-item"><h3><a href="2026-12-31.html">2026-12-31（周四）· 第 3 期</a></h3><p>统一执行接口与诚实评测并进，世界模型与智能体齐齐提速。</p><div class="meta">整理时间：2026-12-31 09:00</div></div>
+<div class="arch-item"><h3><a href="2026-12-30.html">2026-12-30（周三）· 第 2 期</a></h3><p>世界模型迈向通用零样本控制，人形落地与评测尺子同步收紧。</p><div class="meta">整理时间：2026-12-30 00:25</div></div>
 <div class="arch-item"><h3><a href="2026-12-28.html">2026-12-28（周一）· 第 1 期</a></h3><p>人形全身控制补齐评测与部署基础设施，世界模型路线拿到更干净的对照证据。</p><div class="meta">整理时间：2026-12-28 17:30</div></div><footer><span>内容摘编自 arXiv / HuggingFace Papers 公开摘要，关键数字以论文原文为准</span><span><a class="ext" href="https://github.com/chyin/ResearchRadar" target="_blank" rel="noopener">chyin/ResearchRadar</a></span></footer></div></body></html>

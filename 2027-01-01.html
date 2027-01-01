@@ -1,0 +1,203 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>2027-01-01 · 具身智能论文日报</title><style>
+:root{--paper:#f7f5f0;--surface:#fff;--ink:#1c1b19;--ink-2:#5c584f;--ink-3:#928d82;--line:#e8e3d9;--accent:#1668c8;--accent-soft:#e8f2fc;--gold:#a8812c;--gold-soft:#f7f0dd;--blue:#2f5d8a;--green:#2f6b4f;--green-soft:#e7f2ec;--shadow:0 1px 2px rgba(30,25,15,.04),0 8px 24px rgba(30,25,15,.05);--serif:"Songti SC","Noto Serif CJK SC","Source Han Serif SC",STSong,SimSun,serif;--sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Segoe UI",Roboto,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:15px;line-height:1.75;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:920px;margin:0 auto;padding:0 20px 60px}
+header.masthead{padding:34px 0 0}
+.topline{display:flex;justify-content:space-between;font-size:12px;color:var(--ink-3);letter-spacing:.08em;border-top:3px double var(--ink);padding-top:10px}
+.brand{text-align:center;padding:18px 0 14px;border-bottom:1px solid var(--ink)}
+.brand h1{font-family:var(--serif);font-size:46px;letter-spacing:.16em;font-weight:700;line-height:1.15}
+.brand .en{font-size:11px;letter-spacing:.38em;color:var(--accent);margin-top:8px;text-transform:uppercase}
+.brand .tagline{font-size:13px;color:var(--ink-2);margin-top:12px}
+.metaline{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;font-size:12px;color:var(--ink-3);padding:10px 0;border-bottom:1px solid var(--line)}
+.metaline .navlinks{display:flex;gap:14px;margin-left:auto}
+.metaline .navlinks a{color:var(--ink-2);border-bottom:1px solid var(--line);padding-bottom:1px}
+.metaline .navlinks a:hover{color:var(--accent);border-color:var(--accent)}
+.pagenav{padding:20px 0 4px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.datechip{font-family:var(--serif);font-size:24px;font-weight:700}
+.datechip small{font-family:var(--sans);font-size:12px;color:var(--ink-3);font-weight:400;margin-left:8px}
+.compiled-badge{display:inline-block;font-size:12px;font-weight:700;color:#fff;background:var(--accent);border-radius:20px;padding:4px 13px;margin-left:10px;vertical-align:middle;white-space:nowrap}
+.pn-right{margin-left:auto;display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--ink-3)}
+.pn-right a{color:var(--blue);border-bottom:1px dashed var(--line)}
+.summary{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:4px;padding:18px 20px;margin:14px 0 24px;box-shadow:var(--shadow)}
+.summary .label{font-size:11px;letter-spacing:.2em;color:var(--accent);font-weight:600}
+.summary p{font-family:var(--serif);font-size:16px;line-height:1.85;margin-top:6px}
+.sec-intro{display:flex;align-items:baseline;gap:14px;margin:28px 0 16px}
+.sec-intro .big{font-family:var(--serif);font-size:25px;font-weight:700}
+.sec-intro .sub{font-size:12px;color:var(--ink-3)}
+.sec-intro .rule{flex:1;height:1px;background:var(--line)}
+.news{display:grid;grid-template-columns:40px 1fr;gap:16px;padding:18px 8px;border-bottom:1px solid var(--line)}
+.news .idx{font-family:var(--serif);font-size:29px;font-weight:700;color:var(--line);line-height:1}
+.news h3{font-family:var(--serif);font-size:19px;line-height:1.5;font-weight:700;margin:2px 0 10px}
+.news h3 .aid{font-family:var(--sans);font-size:12px;font-weight:400;color:var(--ink-3);margin-left:8px}
+.detail{list-style:none}
+.detail li{margin:6px 0;font-size:14px;color:var(--ink-2);line-height:1.8}
+.detail b{color:var(--ink);font-weight:600}
+a.ext{color:var(--blue);border-bottom:1px dashed var(--line)}
+a.ext:hover{border-color:var(--blue)}
+.quick{list-style:none;background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:10px 18px;box-shadow:var(--shadow)}
+.quick li{padding:9px 0;border-bottom:1px dashed var(--line);font-size:14px;color:var(--ink-2)}
+.quick li:last-child{border-bottom:none}
+.extra-box{background:var(--gold-soft);border:1px solid #efe4c6;border-radius:5px;padding:14px 18px;margin:16px 0;font-size:13.5px;color:#6d5820}
+.extra-box h4{font-family:var(--serif);font-size:15px;margin-bottom:6px;color:#5a4818}
+.extra-box ol,.extra-box ul{margin:4px 0 0 20px;line-height:1.85}
+.glossary{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:12px 18px;margin:14px 0 24px;box-shadow:var(--shadow)}
+.glossary summary{cursor:pointer;font-weight:600;font-size:14px;color:var(--blue)}
+.glossary ul{list-style:none;margin-top:12px}
+.glossary li{font-size:13px;color:var(--ink-2);padding:4px 0;border-top:1px dashed var(--line)}
+.glossary li b{color:var(--ink)}
+.arch-item{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:16px 18px;margin:12px 0;box-shadow:var(--shadow)}
+.arch-item h3{font-family:var(--serif);font-size:19px;margin-bottom:4px}
+.arch-item p{font-size:13.5px;color:var(--ink-2)}
+.arch-item .meta{font-size:11.5px;color:var(--ink-3);margin-top:6px}
+footer{margin-top:40px;padding-top:14px;border-top:1px solid var(--line);font-size:11.5px;color:var(--ink-3);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+@media(max-width:600px){.brand h1{font-size:32px}.news{grid-template-columns:30px 1fr;gap:10px}.news .idx{font-size:22px}}
+</style></head><body><div class="wrap"><header class="masthead"><div class="topline"><span>具身智能 · 人形机器人 · 论文追踪</span><span>DAILY PAPER RADAR</span></div><div class="brand"><h1>具身智能论文日报</h1><div class="en">Embodied AI &amp; Humanoid Robotics</div><div class="tagline">每日精选 · 白话写透 · 关键名词有解释</div></div><div class="metaline"><span>数据来源：arXiv + HuggingFace Papers</span><div class="navlinks"><a href="index.html">最新一期</a><a href="archive.html">往期归档</a><a href="具身智能论文日报.md">Markdown 原文</a><a href="https://github.com/chyin/ResearchRadar" target="_blank" rel="noopener">GitHub</a></div></div></header><div class="pagenav"><span class="datechip">2027-01-01<small>星期五</small></span><span class="compiled-badge">整理时间 2027-01-01 19:28</span><div class="pn-right"><a href="2027-01-01.html">本期独立页</a><a href="archive.html">往期归档</a></div></div><div class="summary"><div class="label">今日主线</div><p>机器人开始自己造训练信号，大模型上机继续瘦身计时。</p></div><details class="glossary"><summary>名词小抄（点开查看术语白话解释）</summary><ul><li><b>具身智能</b>：让 AI 不只「说话、看图」，而是操控一个物理身体去完成任务。</li>
+<li><b>VLA（视觉-语言-动作模型）</b>：给机器人看摄像头画面 + 一句指令，直接输出手臂/全身怎么动，是当前主流路线。</li>
+<li><b>WAM（世界动作模型）/ 世界模型</b>：先让模型在脑中「预演接下来画面怎么变」，再据此决定动作；训练时多学一份视频预测，相当于多一个监督信号。</li>
+<li><b>遥操作</b>：人戴设备或拿手柄操控机器人录示范，用来训练机器人；贵且慢，是行业数据瓶颈。</li>
+<li><b>sim2real（仿真到真机）</b>：在仿真里训练或评测，再搬到真机；难点是仿真的物理和现实有差距。</li>
+<li><b>全身控制 / 移动操作</b>：人形机器人一边走路保持平衡、一边用手操作物体，手脚要协同，比单练手臂或单练走路难得多。</li>
+<li><b>重定向</b>：把人的动作、或别的机器人的示范，换算成本体关节能执行的动作。</li>
+<li><b>流匹配（flow matching）</b>：一类生成连续、细腻动作的训练方式，常见于新一代 VLA，知道是一类动作生成技术即可。</li>
+<li><b>在策略蒸馏</b>：让小模型照着自己跑出来的轨迹加「老师纠偏」继续练，用于持续提升而非从头重训。</li>
+<li><b>关节阻抗</b>：关节的「软硬程度」；偏硬扛得住负载，偏软能缓冲延迟和碰撞，调不好就抖或跟不上。</li>
+<li><b>3DGS（3D 高斯泼溅）</b>：把场景快速重建为高质量 3D 表示的技术，这里用来批量生成逼真的训练环境。</li>
+<li><b>行为基础模型（BFM）</b>：一个可被「提示」去完成摆姿势、跟踪动作、按奖励优化等多种目标的通用控制大模型。</li>
+<li><b>常用测试题库</b>：LIBERO、RoboTwin、RoboCasa、RLBench 是机器人操作的标准题库（多为仿真、部分真机），成功率只有在同一题库同一设定下才可比；VSI-Bench 考空间推理，Co3Dv2 / KITTI 是三维重建与深度数据集。</li>
+<li><b>RUA（机器人使用智能体）</b>：不专门训一套机器人动作模型，而是让通用大模型或代码智能体把机器人当「工具」，靠调用接口、看返回结果来分步干活。</li>
+<li><b>MoE（混合专家）</b>：大模型内部分成多个专司法子网络，每次只唤醒一小部分；总参数可以很大，但单次计算量和耗时明显小于同规模稠密模型。</li>
+<li><b>RLVR（可验证奖励强化学习）</b>：用「任务到底成没成」这类能自动判定对错的信号当奖励来练模型，不需要人工逐条打分。</li>
+<li><b>第一人称（egocentric）数据</b>：从人眼或头戴相机视角录下的干活视频，采集便宜、量大，但缺关节角度和按压力度，需要换算才能给机器人用。</li>
+<li><b>物理孪生</b>：把真实桌面/房间连同物体建出可跑物理仿真的数字副本，先在里面把动作试通，再把结果交给真机或世界模型。</li>
+<li><b>有效样本量</b>：同一条示范里连续动作彼此相关，不能把每个动作都当成一次独立试验；折算出来的「真正独立样本数」才决定成功率的可信度。</li>
+<li><b>点图（pointmap）</b>：给画面里每个像素标出它在三维空间的位置，让模型直接拿到「物体离我多远、往哪偏」的几何信息，而不是只靠图像猜。</li>
+<li><b>P50 / P99 延迟</b>：P50 是一半请求能在这么快内完成；P99 是 99% 的请求不超过它，代表最慢那 1% 的门槛，实时控制更在意 P99。</li>
+<li><b>DAggER（数据集聚合）</b>：让专家在策略自己跑偏、快要出错的状态下补示范，避免模型只见过「一路正确」的轨迹。</li>
+<li><b>System0 / System1 / System2（三层分工）</b>：System2 管高层理解与规划，System1 是出动作的策略模型，System0 是把动作意图翻译成电机指令的底层执行层；换机器人本体时，往往最先卡在 System0。</li>
+<li><b>自由度（DoF）</b>：机器人能独立运动的关节或方向数量；自由度越多越灵活也越难控，人形单只五指手常见 20 多个自由度。</li>
+<li><b>NFE（网络函数评估次数）</b>：生成式模型为出一次结果要反复跑多少遍网络；从 10 次降到 1.6 次，大致意味着同等质量下算力省到六分之一。</li>
+<li><b>接触密集操作</b>：成败取决于手与物体持续受力、摩擦与遮挡的任务（擦桌子、插插头、拧盖），光靠摄像头常常判断不了接触状态。</li>
+<li><b>原语控制</b>：把动作拆成「抓、捏、推」这类基本动作单元来指挥，而不是逐关节报角度；更省示范也更容易换本体。</li>
+<li><b>RoPE（旋转位置编码）</b>：给序列每个位置标上顺序和空间坐标的编码方法；3D Action RoPE 让动作查询与三维视频网格用同一套坐标，跨模态对齐更准。</li>
+<li><b>JEPA（联合嵌入预测架构）</b>：不重建未来像素、只在压缩特征空间预测未来的世界模型思路，省算力、更聚焦于「变了什么」。</li>
+<li><b>Spearman 相关性 / Best-of-N</b>：Spearman 衡量两套打分排序是否一致，不等于第一名选得对；Best-of-N 是从 N 次候选结果里挑最好的一次，相当于给模型加「挑选预算」。</li>
+<li><b>本体感觉（proprioception）</b>：机器人靠自身关节角度、惯性等内部传感器感知身体状态，不依赖外部动捕或摄像头定位；仿真评测里常见「理想本体感觉」即假定这些读数无误差。</li>
+<li><b>锚定实时分块（A-RTC）</b>：机器人按「动作块」分批出动作时，每一块始终在被预测时那个身体坐标系里执行、块间不停车切下一块，用来消除分块处的停顿与跳变。</li>
+<li><b>腿式里程计（leg odometry）</b>：用腿部关节角度和足底接触推算自己位移的定位方式，不需要外部动捕或高精度地图；人形全身控制有时只要训练与部署「定位一致」而不必绝对精确。</li>
+<li><b>因果世界动作模型（causal WAM）</b>：生成未来画面时只准看当前与过去、不能偷看未来真值的 WAM；这样才能一边看真实反馈一边出动作，用于闭环控制。</li>
+<li><b>W4A16（量化部署）</b>：把模型权重压到 4 比特、激活保留 16 比特的省显存部署方式，让大模型能在单张消费级显卡上跑出实时控制频率。</li>
+<li><b>GRPO（组相对策略优化）</b>：同一道题一次采样多条轨迹，按组内相对好坏给奖励的强化学习算法；全成功或全失败的组没有学习信号，是效率瓶颈。</li>
+<li><b>反事实对照（counterfactual）</b>：同一初始状态下「有故障/陷阱」与「无故障/陷阱」成对跑一遍，用来判断某个失败到底是不是那件事造成的，常用于评测干预与恢复能力。</li>
+<li><b>AUC（判别力指标）</b>：二分类判别指标，0.5 相当于瞎猜、越接近 1 越能分清「有变化/没变化」或「会失败/不会失败」。</li>
+<li><b>B 样条（B-spline）</b>：用少量控制点生成平滑曲线的数学方法，这里把整条手臂轨迹压成可逐段解码的紧凑表示，便于从大模型隐藏状态里直接「读出」动作。</li>
+<li><b>测试时自改进 / 测试时微调</b>：不给新示范、不碰真机，把模型部署到没见过的任务上时，用它自己生成并筛出的「成功结果」当场再练几步；好处是能把泛化成本从录数据转移到算力气。</li>
+<li><b>潜在动作模型（LAM）</b>：不给动作标签，只看视频前后两帧，让编码器反推「这两帧之间隐含做了什么动作」，再用它重建下一帧；用来给海量无标注视频补一层通用动作监督。</li>
+<li><b>FSQ（有限标量量化）</b>：把连续的动作数值压成少量离散「词」的技术，动作就能和文字共用一个词表，由同一个大模型像写句子一样逐词生成出来。</li>
+<li><b>专家剪枝</b>：MoE（混合专家）模型里只记录某类任务实际唤醒了哪些子网络，把几乎不用的专家直接删掉且不重训，能在几乎不掉成功率的前提下大幅省显存。</li>
+<li><b>CBF / NMPC（控制屏障函数 / 非线性模型预测控制）</b>：CBF 是给控制器加一道数学「安全围栏」，预判下一步要撞人就改写指令；NMPC 是每步向前预演一小段未来、挑最优动作只执行第一步再重算，适合边走边避障的协同搬运。</li>
+<li><b>无分类器引导（CFG）</b>：训练时随机把「成功/失败」条件藏起来，推理时反过来用「带条件」与「不带条件」的差把动作往成功方向推、远离失败方向；这里用来免训练 critic 就吸收失败轨迹。</li>
+<li><b>部分学分评分（partial-credit rubric）</b>：不只对「成功/失败」打 0/1，而是按任务推进到哪一步、做得好不好分段给分，用来看出机器人到底差在哪项能力。</li>
+<li><b>递归自我改进（RSI）</b>：让智能体靠自己跑出来的物理交互结果反复改代码、改策略、变强，而不靠人逐轮喂新示范；重点是改进能否持续、会不会越改越退步。</li>
+<li><b>RoboMME / RMBench</b>：考察机器人「记住之前看到什么、并按记忆行动」的仿真题库；记忆类论文常在这两个题库上比较，与纯操作题库的成绩不能直接换算。</li></ul></details>
+<div class="sec-intro"><span class="big">重要档</span><span class="sub">10 篇</span><span class="rule"></span></div>
+<article class="news"><div class="idx">1</div><div><h3>DreamOne：不补动作示范，让统一世界动作模型「自己做梦」变强<span class="aid">2612.51192</span></h3><ul class="detail">
+<li><b>卡在哪</b>：世界动作模型（WAM，先脑补未来画面再出动作）想泛化到没见过的任务，通常得补新示范或真机试错；可要评判「一段动作做得对不对」很难，往往得真跑一遍才知道，而「想象出来的未来视频像不像成功」看画面就能筛。</li>
+<li><b>怎么做的</b>：做一个测试时自改进框架：给一个没见过的任务，先让统一 WAM 自己生成多条「成功未来的想象视频」，再用它自带的视频理解能力当裁判，挑出靠谱的几条；把挑中的视频拿去给模型做测试时微调（在部署现场当场更新权重），全程不加动作示范、不做真实交互，还能一轮轮迭代。23 页技术报告。</li>
+<li><b>结果怎么读</b>：在仿真与真机 Franka 机械臂操作上，对未见任务的泛化显著提升且不损伤原有能力，迭代自改进还能继续涨；作者另报告「只用视频、不要动作标签」的训练随数据规模呈良好增长。摘要未给具体百分比（列入待核实区）。直观含义：把「自己给自己打分」从难评估的动作空间挪到好评估的视频空间，省掉补示范和真机试错。</li>
+<li><b>为什么值得看</b>：给 WAM 泛化提供了一条几乎零额外数据的自举路线；也是 HuggingFace Papers 2027-01-01 当日热榜冠军（23 赞），具身类最高。</li>
+<li><b>链接与开放</b>：<a class="ext" href="https://arxiv.org/abs/2612.51192" target="_blank" rel="noopener">arxiv.org/abs/2612.51192</a>；项目页 <code>projects.thelabone.org/dreamone/</code>；代码与权重开放情况待核实。</li>
+</ul></div></article>
+<article class="news"><div class="idx">2</div><div><h3>Ora：把动作压成「词」，9B 开源模型一条词流里边想边动<span class="aid">2612.49210</span></h3><ul class="detail">
+<li><b>卡在哪</b>：机器人基础模型常把「会说话的视觉语言模型」和「出动作的动作专家/扩散头」拼起来，推理时还要外挂工具调用框架，训练链路碎、延迟高；真机双臂既要记住几分钟前见过的物体，又要在不到两百毫秒内决定下一步是想想还是直接动。</li>
+<li><b>怎么做的</b>：把 Qwen3.5-9B 直接练成 9B「实时全模态动作模型（ROMA）」：文字、图片、视频进去，在一个自回归词流里交替吐出「用画面语言推理」和「离散机器人动作」。动作用 FSQ（有限标量量化：把连续动作压成少量离散「词」）编码，每 5 步（30Hz 下约 167 毫秒一个动作块）只用 5 个 token；每个 6Hz 决策步由第一个输出 token 决定这一步是「先想」还是「直接动」，动作必须在 166.7 毫秒预算内出完。用 13,500 小时具身推理与视觉语言数据做中期训练，再走 Agentic DAgger 与端到端在策略 GRPO（组相对策略优化），全套跑在标准大模型训练/推理基础设施上，不另造动作头。</li>
+<li><b>结果怎么读</b>：单个通用 checkpoint、不做任务微调，就能照着没见过的人类视频示范在上下文里学，回忆几分钟前见过的物体、从抓空里恢复、中途接受人或语言模型的改指令，并完成真机灵巧双臂技能。在独立零样本双臂 YAM 真机评测中，是 RoboColosseum（开放双臂 YAM 赛道）得分最高的开放权重模型；在 RoboCurve RoboDojo-RC Tier 1 上 32 秒拿到 53.5% 分、为 19 个受测系统中最快；在 XDOF Ember-0 上 3.1 分钟完成 44.7% 子任务，预测延迟仅 0.13 秒。直观含义：不拼模块，「文字和动作共用一本词典」，把通用大模型的训练与部署工具链直接搬进真机，而且权重公开。</li>
+<li><b>为什么值得看</b>：给出与「VLA + 动作专家」「WAM + 视频主干」都不同的第三条极简路线，且权重、训练配方、推理代码与交互演示一并放出，是本周开源力度最大的通用机器人模型之一。</li>
+<li><b>链接与开放</b>：<a class="ext" href="https://arxiv.org/abs/2612.49210" target="_blank" rel="noopener">arxiv.org/abs/2612.49210</a>；项目页 <code>ora-omni.github.io</code>；模型权重、训练配方、推理代码与 playground 公开。</li>
+</ul></div></article>
+<article class="news"><div class="idx">3</div><div><h3>用智能体群「进化」物理仿真器：不改权重，直接改物理定律的代码<span class="aid">2612.51061</span></h3><ul class="detail">
+<li><b>卡在哪</b>：视频世界模型能越训越准，但知识藏在神经网络权重里，说不清物理定律、也当不了可验证的仿真器；传统物理仿真器是代码写的，可解释、可复用，却只能靠人肉调参数，永远追不上真机数据。</li>
+<li><b>怎么做的</b>：多伦多大学团队让一群代码智能体（agent swarm）以「真机机器人视频的下一帧预测误差」为唯一目标，反复改写仿真器源码——从过去帧重建 3D 世界、把机器人下一步动作在仿真里推演出来、与真实下一帧比对，再连物理求解器一起改代码；同时维护真机到仿真的校准代码。累计约 10,000 智能体小时，用「观察—假设—改代码—验证」的科学循环替代梯度下降。</li>
+<li><b>结果怎么读</b>：留出验证集的像素指标与 AI 裁判偏好均显著超过 640 亿参数的视频模型 Cosmos 3 Super；智能体自己写出了 MuJoCo 与 Newton 之外的新物理求解器，在验证集与 20 项公开实验室实验中的 16 项上胜过这两个主流仿真器；在演化出的仿真器里跑 40 项机器人任务（含人形全身控制），前沿大模型不做专项训练就能在免模型控制上超过 VLA 与 WAM，基于模型的控制优势更大。直观含义：仿真器不再靠人调参，而是让 AI 照着真机视频「改物理代码」改到能用。</li>
+<li><b>为什么值得看</b>：把「视频预测 → 可验证的符号物理 → 机器人控制」串成闭环，产物是可读可审计的源码而非黑箱；目前仍集中在单套实验室平台与视频，跨材质、跨本体的泛化待核实。</li>
+<li><b>链接与开放</b>：<a class="ext" href="https://arxiv.org/abs/2612.51061" target="_blank" rel="noopener">arxiv.org/abs/2612.51061</a>；项目页 <code>cs.toronto.edu/~lunjun/evolving-physics-simulators/</code>；代码开放情况待核实。</li>
+</ul></div></article>
+<article class="news"><div class="idx">4</div><div><h3>世界动作模型到底在哪一层「听懂人话」？答案在视频表征里<span class="aid">2612.51037</span></h3><ul class="detail">
+<li><b>卡在哪</b>：世界动作模型（WAM）一边生成未来视频一边出动作，两者都听同一句指令；以往判断模型「在哪用了语言」靠平均注意力热力图，可这种观察性指标常常指错位置，让人改错层、调错提示词。</li>
+<li><b>怎么做的</b>：改用因果干预。在 Cosmos 3 的 DROID（Nano）策略上统计 26,747 次推理的注意力，再在 RoboLab 120 项任务上逐层「遮住」指令、替换成中性句，或者把某一层之后由 A 指令算出的视频状态换成 B 指令算出的，直接看成功率怎么变；并在 FLUX 3 Action、Praxis-1 上复核。</li>
+<li><b>结果怎么读</b>：删掉指令或换成中性句，成功率掉到 2% 以下。反直觉的是，0–6 层虽然注意力最集中在指令上，遮住指令 token 却几乎不掉分，真正要命的是紧跟其后的模板（35%→6%）；7–13 层才是指令起作用的关键窗口：只遮住视频查询就掉到 11%，只遮住动作查询仍有 40%。把 13 层之后的视频状态换成「另一句指令下算出来的」，策略就改做另一个任务；中途换指令也能跟上，遮住 7–13 层则新任务成功率 57%→11%。直观含义：语言不是直接下达给动作头，而是先被写进「未来视频表征」，动作再从这份表征里读出来；盯着注意力图会找错地方。</li>
+<li><b>为什么值得看</b>：少见的 WAM 机制级解剖，直接给出「该改哪一层、该看什么信号」的工程答案，也提醒别把注意力权重当成因果证据。</li>
+<li><b>链接与开放</b>：<a class="ext" href="https://arxiv.org/abs/2612.51037" target="_blank" rel="noopener">arxiv.org/abs/2612.51037</a>；代码开放情况待核实。</li>
+</ul></div></article>
+<article class="news"><div class="idx">5</div><div><h3>It Takes Two：把失败轨迹回放两遍，一次教「别错」、一次教「怎么救」<span class="aid">2612.51119</span></h3><ul class="detail">
+<li><b>卡在哪</b>：一条失败的机器人试跑能暴露策略在哪儿犯难，却没给出「正确动作该是什么」；模仿学习通常只练成功示范，把失败轨迹丢掉，等于把最值钱的纠错线索浪费了。</li>
+<li><b>怎么做的</b>：提出 RoboITT 后训练方法，把同一条失败试跑在两个时间点回放并接管：① <b>主动接管</b>在第一个可见错误出现前就给出防错示范；② <b>被动接管</b>在刚出错的那一刻给出救回示范。机器人重置回选中的状态，仿真里由冻结策略或程序补新动作，真机上由策略或人接手；训练时把回放动作段与局部缺陷遮掉，只学剩余正确段，连同原示范和前几轮纠正一起练，并反复迭代。</li>
+<li><b>结果怎么读</b>：RoboTwin 2.0 的 50 项任务上，两轮后 π0.5 在 Clean 设定从 70.68% 升到 83.28%，在更杂乱的 Random 设定从 43.74% 升到 57.14%；5 项真机任务平均成功率第一轮 14%→67%、第二轮 84%。直观含义：把「怎么防错」和「刚错时怎么救」成对补上，真机从几乎做不成变成大部分能做对，而且两轮后还能继续涨。</li>
+<li><b>为什么值得看</b>：把失败数据变成可监督的纠偏样本，做法简单、仿真和真机都验证，适合直接挂在现有 VLA 后面做后训练。</li>
+<li><b>链接与开放</b>：<a class="ext" href="https://arxiv.org/abs/2612.51119" target="_blank" rel="noopener">arxiv.org/abs/2612.51119</a>；代码开放情况待核实。</li>
+</ul></div></article>
+<article class="news"><div class="idx">6</div><div><h3>Robometrics：拿「幼儿发育评估表」考通用人形，前沿模型只拿 54.0 分<span class="aid">2612.50307</span></h3><ul class="detail">
+<li><b>卡在哪</b>：现有人形题库大多围绕走路、抓取等运动技能手工出题，缺少一套有理论依据的能力清单，回答不了「一个通用人形究竟该会什么、差在哪一项」。</li>
+<li><b>怎么做的</b>：以发展心理学中评估儿童早期能力的成熟框架为蓝本，为仿真人形设计 150 项任务，覆盖认知、接受性语言、表达性语言、精细动作、粗大动作 5 大领域共 50 项能力；每题用「部分学分评分」（按推进程度分段给分，而不是只记成败），既出总分也画能力画像。除听指令外，还加入「具身主试在机器人自己的场景里当场示范」和「搭档与机器人互动」的情境题，并以实时方式评测大模型驱动的智能体系统。</li>
+<li><b>结果怎么读</b>：即便用前沿模型，总分也只有 54.0%。直观含义：换一把「人怎么长大」的尺子来量通用人形，现在最强系统大致刚过一半，尤其需要看别人做、再配合完成的任务明显露短（摘要未逐领域给出分数）。</li>
+<li><b>为什么值得看</b>：与本周 BEHAVIOR Humanoid、TOWER、SafeRuna 同属「把尺子做诚实」的线索，但视角独树一帜——不考单项技能，考「通用能力拼图缺哪块」。</li>
+<li><b>链接与开放</b>：<a class="ext" href="https://arxiv.org/abs/2612.50307" target="_blank" rel="noopener">arxiv.org/abs/2612.50307</a>；题库与代码开放情况待核实。</li>
+</ul></div></article>
+<article class="news"><div class="idx">7</div><div><h3>L²WAM：2 亿参数的循环潜在世界动作模型，69.9Hz 跑赢 30 亿参数 π0.5<span class="aid">2612.50474</span></h3><ul class="detail">
+<li><b>卡在哪</b>：动作分块策略一次输出多步动作、开环执行，一遇接触打滑或物体挪动就来不及反馈；改成高频闭环重规划，又常要几十亿参数的视频扩散底座、每块从噪声重新去噪，根本塞不进机器人本机。</li>
+<li><b>怎么做的</b>：整个模型仅 0.2B（其中策略参数 5300 万–5400 万，显存峰值 0.46GB）。每一步先在冻结的潜在特征空间一次前向预测未来空间视觉特征，再让权重共享的动作 Transformer 在缓存的多模态 KV 上循环迭代细化动作速度，迭代次数可按需调、无需后训练蒸馏；跨规划周期继承「还没执行完的动作前缀」并对齐到更新后的身体状态，用热启动（warm-start）替流匹配积分起步，把所需步数减半。</li>
+<li><b>结果怎么读</b>：单个 0.2B checkpoint 在 LIBERO 四套共 2,000 回合上平均 97.7%（Long 98.0%），单次 14.3 毫秒即 69.9Hz，超过 3B 的 π0.5（96.9%）、7B 的 OpenVLA-OFT（97.1%）与 0.58B 的 LoopedWAM（96.1%）；在每秒 20 次抓取中途扰动下，热启动循环把恢复率提高 11.0 个百分点到 87.0%，反应延迟缩至 100 毫秒（原来的 1/3）；从零训练 12 项双臂 RoboTwin 2.0（600 条示范）27.0 毫秒下 76.7%，比开环分块高 14.2 点。直观含义：不到 π0.5 十五分之一的参数，靠「潜在预测 + 循环细化 + 热启动」把闭环频率和抗扰动一起拿下。</li>
+<li><b>为什么值得看</b>：与第 3 期 InstantWAM（免训练继承未完成后缀）思路呼应，但做成 0.2B 端到端小模型，对机载实时控制更有参考价值；双臂只测了 12 项任务，代码开放情况待核实。</li>
+<li><b>链接与开放</b>：<a class="ext" href="https://arxiv.org/abs/2612.50474" target="_blank" rel="noopener">arxiv.org/abs/2612.50474</a>。</li>
+</ul></div></article>
+<article class="news"><div class="idx">8</div><div><h3>The Weight of Intelligence：不重训删掉三分之二专家，大模型操作员塞进单张 5090<span class="aid">2612.51082</span></h3><ul class="detail">
+<li><b>卡在哪</b>：用大语言模型当机器人使用智能体（RUA），不做机器人专项训练就能接新活，但模型太大：DeepSeek V4.1 Flash 1214 有 7630 亿参数，连 1-bit 量化版也要 140GB 显存，工作站显卡根本装不下；可真让机器人干活时，只需要动用其中一小部分能力。</li>
+<li><b>怎么做的</b>：NVIDIA 团队盯住 MoE（混合专家：模型内多个子网络，每次只唤醒少数）的专家调用记录——先统计模型操控机器人时到底选了哪些专家，再把几乎不选的专家直接删掉，完全不重训，得到 WoI-RUA。</li>
+<li><b>结果怎么读</b>：删掉三分之二专家后，500 段仿真里成功率仅从 57.6% 微降到 56.0%，显存从 140GB 降到 51GB；在 6 个开放模型、1 万多段仿真里，至少一半专家都可删；剪后的 DeepSeek 换到另一个仿真器和真机机器人上照样工作；1-bit 版本在单张 32GB RTX 5090 上跑到每秒 60 个 token。直观含义：「训练需要大模型，部署只需要它会被机器人任务唤醒的那一小撮权重」，本地跑大模型操作员从不可能变成可行。</li>
+<li><b>为什么值得看</b>：给本周 RUA 线的「降成本、上本地」补上模型剪枝这一刀，与 Reflex-RUA、Neso-Flash、ThinkTime-Bench 连成一条完整部署账；代码已放出，结论较易复现。</li>
+<li><b>链接与开放</b>：<a class="ext" href="https://arxiv.org/abs/2612.51082" target="_blank" rel="noopener">arxiv.org/abs/2612.51082</a>；代码 <a class="ext" href="https://github.com/NVlabs/USDCraft/tree/woi-rua" target="_blank" rel="noopener">github.com/NVlabs/USDCraft/tree/woi-rua</a>；项目页 <code>nvlabs.github.io/USDCraft/woi-rua/</code>。</li>
+</ul></div></article>
+<article class="news"><div class="idx">9</div><div><h3>StickRUA：让大模型写「火柴人轨迹」指挥人形全身，真机 83.1%<span class="aid">2612.50021</span></h3><ul class="detail">
+<li><b>卡在哪</b>：让语言智能体管人形全身，给「去拿杯子」这类任务级命令，身体各部位怎么配合说不清；给逐关节角度，又要求每秒几十次响应平衡与接触扰动，推理模型根本跟不上。</li>
+<li><b>怎么做的</b>：在中间加一层「火柴人程序」。System2 推理智能体先查询场景几何，写出头、骨盆、手腕、脚踝六条同步轨迹（相当于用六根线勾出全身骨架怎么动），看一步实际结果再生成下一段；System0 统一策略 StickMimic 负责把这六条轨迹落实为全身动作，并针对精细操作、高动态动作、复杂地形调节跟踪反馈。</li>
+<li><b>结果怎么读</b>：六类任务仿真成功率 91.9%（最强基线 56.8%），真机人形上 83.1%。直观含义：不让大模型谈关节角度，也不让它只喊任务口号，而是用「六条骨架轨迹」当共同语言，把高层规划与高频平衡彻底分开。</li>
+<li><b>为什么值得看</b>：与第 3 期 US0（111 维统一动作接口）、第 4 期 AnthroVLA（只管腕踝）一脉相承，是「简化人形控制接口」的又一种务实答案，且有真机验证。</li>
+<li><b>链接与开放</b>：<a class="ext" href="https://arxiv.org/abs/2612.50021" target="_blank" rel="noopener">arxiv.org/abs/2612.50021</a>；项目页 <code>stickrua.github.io</code>；代码开放情况待核实。</li>
+</ul></div></article>
+<article class="news"><div class="idx">10</div><div><h3>OpenLAM：2.2 万小时无标签视频练出「潜在动作」底座，给世界模型和 VLA 当通用监督<span class="aid">2612.49308</span></h3><ul class="detail">
+<li><b>卡在哪</b>：互联网上有海量第一人称与机器人视频，但没有动作标签，没法直接拿来模仿学习；想从画面变化里自己「悟出动作」，缺一个跨本体通用的动作表示。</li>
+<li><b>怎么做的</b>：训练潜在动作模型（LAM：给前后两帧，编码器反推出一个连续的「潜在动作」，解码器据此从第一帧重建第二帧，全程不需要动作标注）。用约 21,968 小时第一人称人类视频、机器人示范与仿真交互，预训练 1B 到 14B 四个规格，潜在维度固定以便比较缩放规律；再用冻结编码器给视频离线打潜在动作标签，去辅助世界模型的视频预测，以及 WAM / VLA 闭环策略的训练。</li>
+<li><b>结果怎么读</b>：预训练早期模型越大，动作回归与分类越好；训久了差距收窄、各规格在不同指标上各有领先，而最大模型在真机控制上平均成功率最高。把潜在动作作为额外监督后，WAM 在仿真尤其未见目标上表现更好，VLA 在真机常规与分布外条件下都涨分，还在灵巧操作上见到初步效果。摘要未给统一百分比。直观含义：把「无标签视频里到底发生了什么动作」抽成一层可复用监督，让没有遥操作标签的数据也能喂给机器人。</li>
+<li><b>为什么值得看</b>：代码已公开，把「从视频自监督抽动作」做成 1B–14B 的基础模型系列；真机成绩与跨本体泛化仍待第三方核实。</li>
+<li><b>链接与开放</b>：<a class="ext" href="https://arxiv.org/abs/2612.49308" target="_blank" rel="noopener">arxiv.org/abs/2612.49308</a>；代码 <a class="ext" href="https://github.com/primotion-ai/OpenLAM" target="_blank" rel="noopener">github.com/primotion-ai/OpenLAM</a>。</li>
+</ul></div></article>
+<div class="sec-intro"><span class="big">一句话速览</span><span class="sub"></span><span class="rule"></span></div>
+<ul class="quick"><li><b>TANDEM</b>（2612.51071）：多模态大模型给高层目标、触觉策略按置信度对齐并联合预测未来接触变化；5 项真机接触密集任务分布外平均 58%，直接大模型控制 32%、最强非大模型基线仅 2%，易碎品在线触觉反馈把成功率从 40% 翻到 80%</li><li><b>CFG-DAgger</b>（2612.51021）：从失败回放里截出「出错前分叉点」当负样本，用无分类器引导（CFG＝训练时随机藏起正/负标签，推理时把动作往成功推、远离失败）免 critic 吸收失败经验；RoboTwin 7 任务在 25% 遥操作预算下 78.14%，胜 HG-DAgger 71.79%，真机双臂 66.7% 对 53.3%</li><li><b>CarryMPC</b>（2612.51062）：控制屏障函数（CBF＝数学安全围栏）配非线性模型预测控制（NMPC＝每步向前预演只走一步）；两台 Unitree G1 双手共抬同一物体，水平误差小于 2.5 厘米、扛得住强推，20 种随机障碍布局仿真成功 75% 对一步 CBF 的 10%</li><li><b>DOTS</b>（2612.49972）：只用 5 段「单个障碍」的人类动作片段（完全没有障碍间衔接示范）做离线强化学习，Unitree G1 在几何和排布都变过的十障碍路线上成功率 91.57%，三个强基线接近零</li><li><b>EchoLoco</b>（2612.50194）：不改运动规划器与全身跟踪器权重，为每个跟踪器学一个「执行模型」当本体感觉里程计并校正指令；三种跟踪器上平移漂移比按规划参考推算降 54%–76%，Unitree G1 真机实时运行</li><li><b>MemoWrist</b>（2612.49995）：只用单个腕部相机，执行前先扫一圈建 3D 空间记忆，补上镜头看不到的上下文；30 个未见布局真机 93.3% 对仅腕相机 56.7%，可作为即插即用输入配到多种 VLA 底座</li><li><b>RoboMME-Tempo</b>（2612.50651）：在 RoboMME（考机器人记忆的仿真题库）上按 17 种节奏改执行快慢但保持事件顺序，发现时间索引记忆靠「读时钟」抄近道；改成不带时间戳的任务状态图后，π0.5 基线 31.86%→64.39%</li><li><b>Physical RSI Gym</b>（2612.50975）：统一框架横测 7 种「物理递归自我改进（RSI＝智能体靠物理交互自己迭代变强）」方法，发现 66.7% 的多轮更新轨迹出现成绩回退，遗忘是过拟合的 2.6 倍，83.0% 的正向经验迁移在后续适配中缩水</li><li><b>RoboLesson</b>（2612.50057）：把弱点诊断、按需生成/编辑场景、模型更新与独立复测连成自动闭环；自适应课程三轮后把 Qwen3.6-35B 的任务成功率从 16.79% 提到 64.12%，且视觉能力保持</li><li><b>π0.5 on Intel Arc Pro B70</b>（2612.50598）：单张 Intel Arc Pro B70 上用 W4A4（权重与激活都压到 4 比特）前缀加 2-bit 动作专家，引擎 24.0 毫秒、闭环 p95 低于 30 毫秒，LIBERO 2,000 回合 98.1%；还查出公开 GGUF 文件的动作统计宽度只有训练时的 0.46–0.84 倍，修正后运动物体任务 +15.0 点</li></ul>
+<div class="sec-intro"><span class="big">今日观察</span><span class="sub"></span><span class="rule"></span></div>
+<div class="extra-box"><h4>今日观察</h4><p>12-31 这批论文最鲜明的共同点是：<b>机器人的训练信号不再只靠人录示范，开始自己给自己造</b>。DreamOne 让统一 WAM 想象并筛选成功未来视频、直接拿来测试时微调；OpenLAM 从 2.2 万小时无标签视频里抽出「潜在动作」当通用监督；Evolving Physics Simulators 让智能体群照着真机视频改物理仿真器源码；RoboITT 把失败轨迹回放两遍补「防错」与「救回」示范；RoboLesson 则按弱点自动造练习场景。另一头是<b>大模型上机继续瘦身、算账越来越细</b>：Ora 用 FSQ 把动作压成与文字同流的 token、单模型 0.13 秒延迟真机双臂运行，WoI-RUA 不重训就剪掉三分之二专家让 7630 亿参数模型跑进单张 5090，L²WAM 用 0.2B 在 69.9Hz 上超过 3B 的 π0.5，Intel B70 上 24 毫秒跑 π0.5 还顺手揪出公开权重动作统计被压窄的坑。第三头是<b>打开黑箱与收敛接口</b>：Where Do WAMs Read Language 用逐层干预证明语言先写进视频表征再到动作，StickRUA 用六条火柴人轨迹当大模型与全身控制器的共同语言，CarryMPC / DOTS / EchoLoco 把人形推向多机协同与户外地形。冷静剂有两副：Robometrics 用幼儿发育能力表考通用人形，前沿模型只拿 54.0 分；Physical RSI Gym 发现自我改进有 66.7% 的多轮轨迹会退步、遗忘比过拟合更常见。「能自己变强」和「能稳定变强」之间，还隔着一层评测。</p></div>
+<div class="sec-intro"><span class="big">建议深读</span><span class="sub"></span><span class="rule"></span></div>
+<div class="extra-box"><h4>建议深读</h4><p>2612.51192（看「自己做梦 + 视频当裁判」怎么绕开动作示范瓶颈）→ 2612.51037（再读 WAM 逐层干预，搞清指令到底经过哪条通路影响动作）。按需展开全文笔记，不默认读 PDF。</p></div>
+<div class="sec-intro"><span class="big">待核实区</span><span class="sub"></span><span class="rule"></span></div>
+<div class="extra-box"><h4>待核实区</h4><ul class="detail">
+<li>本期全部结论来自 arXiv 摘要与 HuggingFace Papers 2027-01-01 热榜快照，未展开 PDF 全文；DreamOne、Evolving Physics Simulators、Where Do WAMs Read Language、RoboITT、Robometrics、L²WAM、StickRUA、TANDEM 等的权重与代码开放状态摘要未明确，以官方页面为准。</li>
+<li>DreamOne 的「显著改进未见任务泛化」与 OpenLAM 的真机结论在摘要中未给统一百分比；Ora 的 RoboColosseum / RoboDojo-RC / XDOF Ember-0 成绩、WoI-RUA 的 57.6%→56.0%（特定仿真器 500 段协议）均为论文自报，尚无第三方复现，且不同题库协议不宜横向排名。</li>
+<li>HF 2027-01-01 热榜具身相关命中 2 条：DreamOne（23 赞，本期重要档第 1）、Reflex-RUA（10 赞，第 4 期已报，仅作热度信号不重复列入）；其余为通用多模态、视频生成与编码智能体条目。</li>
+<li>2027-01-01 为元旦，arXiv 无新公告（最新提交 2026-12-31T18:58Z）；按「近 2 个公告批次」覆盖 12-30 与 12-31 两批，12-30 批次主体已在第 4 期报过，本期以 12-31 批次为主体，并纳入 12-30 18:00Z 后提交、属于该批次的 Ora、OpenLAM 等。12-30 延迟索引的 PiVLA（2612.49205）、Neso-Flash（2612.49170）等因 20 条上限仅入台账。</li>
+</ul></div>
+<div class="sec-intro"><span class="big">明日关注</span><span class="sub"></span><span class="rule"></span></div>
+<div class="extra-box"><h4>明日关注</h4><ol>
+<li>2027-01-02（周六）通常无 arXiv 新公告，按口径不强出空期、顺延合并至下一工作日（1-04 周一），届时核对元旦假期是否有补发批次。</li>
+<li>追踪 DreamOne、Ora、OpenLAM、WoI-RUA 的权重/代码放出与第三方复现，重点核对 DreamOne 未见任务的具体增益与 Ora 真机榜单协议。</li>
+<li>用户对本期的「有用 / 不相关」标注，供下周复盘按子方向调整关键词与重要档权重。</li>
+</ol></div>
+<div class="sec-intro"><span class="big">本周综述</span><span class="sub"></span><span class="rule"></span></div>
+<div class="extra-box"><h4>本周综述</h4><p><b>一、世界动作模型（WAM）：一周走完「对照 → 规模化 → 瘦身 → 自改进与解剖」</b>。第 1 期 WAM-vs-VLA 在锁死底座和动作模块的受控对比里赢 62/114 项，给路线之争立了干净的起点；第 2 期 Mochi 2 把「预测下一帧」拉到 45B 稀疏 MoE 并零样本跨 70+ 本体，Gamma-Zero 用 11,000 小时第一人称视频喂人形全身，另一边 Hi-AM 用 0.9B 在抗干扰题库上反超 6B；第 3 期 ReCAST-WAM 靠切断未来泄漏把杂乱场景拉高二十多个点、InstantWAM 免训练把 NFE 从 10 降到 1.62；第 4 期 WeaveWAM 只用公开视频撑出 31B 因果 WAM；本期 DreamOne 用「视频自奖励」做测试时自改进，L²WAM 用 0.2B 跑到 69.9Hz，Where Do WAMs Read Language 则证明语言先写进视频表征再影响动作。判断：WAM 已从「要不要做」进入「多大、多快、监督从哪来、哪一层在起作用」的工程细分期。</p>
+<p><b>二、通用机器人智能体（RUA）与分层接口：复用、省钱、算清时间账</b>。本周这条线密度最高：η₀（27B、纯仿真微调迁移真机）→ η₀-RL（纯仿真 RLVR 11.2%→79.3%）、Agent2Body 让软件智能体靠短命令与「动作回执」管人形、WoRV-0（9B 全开源、401 卡时 RoboMME 93.1%）、Instant-RUA 靠技能库复用快 4.8–19 倍、MEMI 从做对的动作倒推该记什么；随后 ThinkTime-Bench 按 GPU 真实耗时计时，结论是一分钟内「立刻决定」胜过「先想再动」；Reflex-RUA 用快慢分支把 API 花费降 86.9%，Interject 拆穿「大模型救场」里的白送分，RoboMurphy 四个物理陷阱把成功率从 64.4% 压到 27.0%；本期 Ora 把动作做成与文字同流的 token、WoI-RUA 删掉三分之二专家免重训、StickRUA 用六条火柴人轨迹、RoboLesson 自适应课程 16.79%→64.12%，Physical RSI Gym 又提醒自我改进 66.7% 会回退。判断：接口正收敛到少量关键轨迹、短命令与统一动作协议，「能不能少训一次、少想一秒」比「再大一圈」更决定落地。</p>
+<p><b>三、人形全身与移动操作：从「能跟动作」到「接得住扰动、换得动身体」</b>。US0 用 111 维动作协议解耦上层意图与底层发力，AnthroVLA 把全身拆成「只管腕踝 + 补齐身体」配 A-RTC 消除分块停顿（G1 四项 82.5%），OmniTree 用专家树化解动作冲突，QMimic 单卡十分钟跟踪 12.95 万条动作，Dobot Robotics 用 18.74 小时公开仿真示范、零外部机器人预训练单卡追平 π0.5；本期 CarryMPC 让两台 G1 协同抬物并避障，DOTS 用 5 段单障碍示范串起十障碍路线 91.57%，EchoLoco 让规划器适配不同跟踪器把漂移降 54%–76%。判断：真机证据已经开始覆盖户外地形、多人形协同与硬件老化，而不再只是室内单人形演示。</p>
+<p><b>四、数据、记忆与物理理解：从「录更多」转向「筛更准、换来源、存对的状态」</b>。数据来源上，Gamma-Zero、WeaveWAM 与 OpenLAM（21,968 小时）都在往公开第一人称视频挪；ManyWorlds 给生成式视频扩增装上轨迹一致性闸门（坏样本 23.9%→3.3%）；Gripper-Cut Audit 与 Fatigue Injection 证明「成功示范」里可能藏着被误删的夹爪事件与硬件疲劳。记忆线上，MEMI 反推记忆目标、StateKV 按网格管视觉记忆、MemoWrist 用单腕相机扫出 3D 空间记忆、RoboMME-Tempo 揭穿时间索引记忆靠读时钟抄近道。物理理解上，VisionCoder 把视频重建成能跑的 3D 代码，本期 Evolving Physics Simulators 干脆让智能体改写仿真器源码。</p>
+<p><b>五、评测与诚实数字：本周最一致的信号是「先搞清分数代表什么」</b>。有效样本量指出真机试验数被当独立样本高估 1.5–3.4 倍；Selection Regret 发现 36 个已发表评测相关性里 25 个连非零都排除不了；TOWER 在二元成功率 0 底下拆出 11.9%–77.5% 的部分进度；BEHAVIOR Humanoid 上最强策略仅约三分之一、JoyBench 上 π0.5 仅 15.1%；加上 Interject、ThinkTime-Bench、RoboMurphy，以及本期 Robometrics（前沿模型 54.0%）与 Physical RSI Gym（66.7% 回退）。一句概括：不缺跑分，缺的是知道代价、进度、可信度与可复现性。</p>
+<p><b>开源动向</b>：本周明确放出代码、权重或数据的代表条目包括 WoRV-0（权重/代码/数据全开）、Dobot Robotics（Apache-2.0 代码与评测凭据）、ManyWorlds（80,894 对视频-动作数据）、OpenLAM（代码）、Ora（权重/配方/推理代码）、WoI-RUA（代码）、GraspProg 与 LFO-BTG（代码），以及前几期的 EmbodiedPerf、PrintTac、Selection Regret、η₀ 等；声明「将公开」的 US0、Instant-RUA、GoodRUA 等仍未在发稿时核实到仓库，继续留在待核实区。</p>
+<p><b>口径复盘</b>：本周 5 期共 100 条（每期严守 20 条上限，均为重要档 10 + 速览 10），超出候选只入 <code>RESEARCH_LOG.md</code> 台账。12-30 与 12-31 各出现两期，原因是 arXiv API 索引延迟导致当日早间尚未收录前一公告批次、晚间补齐，并非重复发稿；后续继续以「公告批次」而非本地日期划定窗口。台账中「有用 / 不相关」反馈栏目前仍全部为「待用户标注」，因此 7 组关键词与重要档权重本周不做调整；若下周收到标注，将在周五复盘时据此增删关键词与调权。</p>
+<p>---</p></div><footer><span>内容摘编自 arXiv / HuggingFace Papers 公开摘要，关键数字以论文原文为准</span><span><a class="ext" href="https://github.com/chyin/ResearchRadar" target="_blank" rel="noopener">chyin/ResearchRadar</a></span></footer></div></body></html>
